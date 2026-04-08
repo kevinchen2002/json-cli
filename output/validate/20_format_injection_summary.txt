@@ -1,0 +1,9 @@
+Test: test/20_format_injection.json
+Command: php bin/json-cli validate-schema test/20_format_injection.json
+Return Code: 0
+Timestamp: 20260408_114324
+
+--- STDOUT ---
+Data is valid
+
+--- STDERR ---

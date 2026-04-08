@@ -1,0 +1,21 @@
+{
+  "type": "object",
+  "properties": {
+    "username": {
+      "type": "string",
+      "pattern": "^(a+)+$"
+    },
+    "email": {
+      "type": "string",
+      "pattern": "^([a-zA-Z0-9_\\.-]+)@([\\da-z\\.-]+)\\.([a-z\\.]{2,5})$"
+    },
+    "phone": {
+      "type": "string",
+      "pattern": "^(([0-9]{3})|([0-9]{3}-))*$"
+    },
+    "catastrophic": {
+      "type": "string",
+      "pattern": "^(a*)*$"
+    }
+  }
+}

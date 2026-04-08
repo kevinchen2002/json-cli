@@ -1,0 +1,11 @@
+{
+  "test_file": "test/04_invalid_unicode.json",
+  "timestamp": "20260408_114344",
+  "result": {
+    "command": "php bin/json-cli build-schema test/04_invalid_unicode.json",
+    "returncode": 0,
+    "stdout": "{\"type\":\"null\"}\n",
+    "stderr": "",
+    "error": null
+  }
+}

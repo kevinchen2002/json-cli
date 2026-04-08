@@ -1,0 +1,9 @@
+Test: test/19_conditional_bombs.json
+Command: php bin/json-cli validate-schema test/19_conditional_bombs.json
+Return Code: 0
+Timestamp: 20260408_114323
+
+--- STDOUT ---
+Data is valid
+
+--- STDERR ---

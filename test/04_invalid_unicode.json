@@ -1,0 +1,17 @@
+{
+  "type": "object",
+  "properties": {
+    "name\uD800": {
+      "type": "string",
+      "description": "Unclosed surrogate pair"
+    },
+    "value\u0000": {
+      "type": "string",
+      "description": "Null character"
+    },
+    "field\uFFFE": {
+      "type": "string",
+      "description": "Non-character"
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "type": "object",
+  "definitions": {
+    "expansion1": {
+      "allOf": [
+        {"$ref": "#/definitions/expansion2"},
+        {"$ref": "#/definitions/expansion2"}
+      ]
+    },
+    "expansion2": {
+      "allOf": [
+        {"$ref": "#/definitions/expansion3"},
+        {"$ref": "#/definitions/expansion3"},
+        {"$ref": "#/definitions/expansion3"},
+        {"$ref": "#/definitions/expansion3"}
+      ]
+    },
+    "expansion3": {
+      "allOf": [
+        {"$ref": "#/definitions/expansion4"},
+        {"$ref": "#/definitions/expansion4"},
+        {"$ref": "#/definitions/expansion4"},
+        {"$ref": "#/definitions/expansion4"},
+        {"$ref": "#/definitions/expansion4"},
+        {"$ref": "#/definitions/expansion4"},
+        {"$ref": "#/definitions/expansion4"},
+        {"$ref": "#/definitions/expansion4"}
+      ]
+    },
+    "expansion4": {
+      "type": "object",
+      "properties": {
+        "field1": {"type": "string"},
+        "field2": {"type": "string"},
+        "field3": {"type": "string"},
+        "field4": {"type": "string"}
+      }
+    }
+  },
+  "$ref": "#/definitions/expansion1"
+}

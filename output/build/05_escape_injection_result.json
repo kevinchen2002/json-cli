@@ -1,0 +1,11 @@
+{
+  "test_file": "test/05_escape_injection.json",
+  "timestamp": "20260408_114344",
+  "result": {
+    "command": "php bin/json-cli build-schema test/05_escape_injection.json",
+    "returncode": 0,
+    "stdout": "{\"properties\":{\"type\":{\"type\":\"string\"},\"properties\":{\"$ref\":\"#/definitions/properties\"}},\"type\":\"object\",\"definitions\":{\"properties\":{\"properties\":{\"name\\\"\\n\":{\"$ref\":\"#/definitions/properties.name\\\"\\n\"},\"script<script>alert(1)</script>\":{\"$ref\":\"#/definitions/properties.script<script>alert(1)<~01script>\"}},\"type\":\"object\"},\"properties.name\\\"\\n\":{\"properties\":{\"type\":{\"type\":\"string\"},\"pattern\":{\"type\":\"string\"}},\"type\":\"object\"},\"properties.script<script>alert(1)<~1script>\":{\"properties\":{\"type\":{\"type\":\"string\"}},\"type\":\"object\"}}}\n",
+    "stderr": "",
+    "error": null
+  }
+}

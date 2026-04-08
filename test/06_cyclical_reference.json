@@ -1,0 +1,12 @@
+{
+  "type": "object",
+  "definitions": {
+    "A": {
+      "$ref": "#/definitions/B"
+    },
+    "B": {
+      "$ref": "#/definitions/A"
+    }
+  },
+  "$ref": "#/definitions/A"
+}

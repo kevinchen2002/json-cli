@@ -1,0 +1,11 @@
+{
+  "test_file": "test/14_schema_bomb.json",
+  "timestamp": "20260408_114318",
+  "result": {
+    "command": "php bin/json-cli validate-schema test/14_schema_bomb.json",
+    "returncode": 0,
+    "stdout": "Data is valid\n",
+    "stderr": "",
+    "error": null
+  }
+}

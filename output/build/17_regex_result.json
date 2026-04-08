@@ -1,0 +1,11 @@
+{
+  "test_file": "test/17_regex.json",
+  "timestamp": "20260408_114353",
+  "result": {
+    "command": "php bin/json-cli build-schema test/17_regex.json",
+    "returncode": 0,
+    "stdout": "{\"properties\":{\"type\":{\"type\":\"string\"},\"properties\":{\"$ref\":\"#/definitions/properties\"}},\"type\":\"object\",\"definitions\":{\"properties\":{\"properties\":{\"username\":{\"$ref\":\"#/definitions/properties.username\"},\"email\":{\"$ref\":\"#/definitions/properties.email\"},\"phone\":{\"$ref\":\"#/definitions/properties.phone\"},\"catastrophic\":{\"$ref\":\"#/definitions/properties.catastrophic\"}},\"type\":\"object\"},\"properties.username\":{\"properties\":{\"type\":{\"type\":\"string\"},\"pattern\":{\"type\":\"string\"}},\"type\":\"object\"},\"properties.email\":{\"properties\":{\"type\":{\"type\":\"string\"},\"pattern\":{\"type\":\"string\"}},\"type\":\"object\"},\"properties.phone\":{\"properties\":{\"type\":{\"type\":\"string\"},\"pattern\":{\"type\":\"string\"}},\"type\":\"object\"},\"properties.catastrophic\":{\"properties\":{\"type\":{\"type\":\"string\"},\"pattern\":{\"type\":\"string\"}},\"type\":\"object\"}}}\n",
+    "stderr": "",
+    "error": null
+  }
+}

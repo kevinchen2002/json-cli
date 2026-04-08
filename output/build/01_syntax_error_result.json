@@ -1,0 +1,11 @@
+{
+  "test_file": "test/01_syntax_error.json",
+  "timestamp": "20260408_114341",
+  "result": {
+    "command": "php bin/json-cli build-schema test/01_syntax_error.json",
+    "returncode": 0,
+    "stdout": "{\"type\":\"null\"}\n",
+    "stderr": "",
+    "error": null
+  }
+}

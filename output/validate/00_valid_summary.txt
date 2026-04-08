@@ -1,0 +1,9 @@
+Test: test/00_valid.json
+Command: php bin/json-cli validate-schema test/00_valid.json
+Return Code: 0
+Timestamp: 20260408_114308
+
+--- STDOUT ---
+Data is valid
+
+--- STDERR ---

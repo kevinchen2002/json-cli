@@ -1,0 +1,11 @@
+{
+  "test_file": "test/12_exponential_expansion.json",
+  "timestamp": "20260408_114317",
+  "result": {
+    "command": "php bin/json-cli validate-schema test/12_exponential_expansion.json",
+    "returncode": 0,
+    "stdout": "Data is valid\n",
+    "stderr": "",
+    "error": null
+  }
+}

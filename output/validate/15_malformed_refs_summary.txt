@@ -1,0 +1,8 @@
+Test: test/15_malformed_refs.json
+Command: php bin/json-cli validate-schema test/15_malformed_refs.json
+Return Code: 255
+Timestamp: 20260408_114319
+
+--- STDOUT ---
+
+--- STDERR ---

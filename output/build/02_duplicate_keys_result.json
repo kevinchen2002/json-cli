@@ -1,0 +1,11 @@
+{
+  "test_file": "test/02_duplicate_keys.json",
+  "timestamp": "20260408_114342",
+  "result": {
+    "command": "php bin/json-cli build-schema test/02_duplicate_keys.json",
+    "returncode": 0,
+    "stdout": "{\"properties\":{\"type\":{\"type\":\"string\"},\"properties\":{\"$ref\":\"#/definitions/properties\"}},\"type\":\"object\",\"definitions\":{\"properties\":{\"properties\":{\"name\":{\"$ref\":\"#/definitions/properties.name\"}},\"type\":\"object\"},\"properties.name\":{\"properties\":{\"type\":{\"type\":\"string\"}},\"type\":\"object\"}}}\n",
+    "stderr": "",
+    "error": null
+  }
+}

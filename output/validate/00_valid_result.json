@@ -1,0 +1,11 @@
+{
+  "test_file": "test/00_valid.json",
+  "timestamp": "20260408_114308",
+  "result": {
+    "command": "php bin/json-cli validate-schema test/00_valid.json",
+    "returncode": 0,
+    "stdout": "Data is valid\n",
+    "stderr": "",
+    "error": null
+  }
+}

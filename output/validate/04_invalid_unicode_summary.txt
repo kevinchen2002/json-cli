@@ -1,0 +1,10 @@
+Test: test/04_invalid_unicode.json
+Command: php bin/json-cli validate-schema test/04_invalid_unicode.json
+Return Code: 1
+Timestamp: 20260408_114311
+
+--- STDOUT ---
+Data is invalid
+Object, boolean expected, null received
+
+--- STDERR ---

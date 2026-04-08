@@ -1,0 +1,11 @@
+{
+  "test_file": "test/00_valid.json",
+  "timestamp": "20260408_114341",
+  "result": {
+    "command": "php bin/json-cli build-schema test/00_valid.json",
+    "returncode": 0,
+    "stdout": "{\"properties\":{\"type\":{\"type\":\"string\"},\"properties\":{\"$ref\":\"#/definitions/properties\"},\"required\":{\"items\":{\"type\":\"string\"},\"type\":\"array\"},\"additionalProperties\":{\"type\":\"boolean\"}},\"type\":\"object\",\"definitions\":{\"properties\":{\"properties\":{\"name\":{\"$ref\":\"#/definitions/properties.name\"},\"age\":{\"$ref\":\"#/definitions/properties.age\"},\"email\":{\"$ref\":\"#/definitions/properties.email\"}},\"type\":\"object\"},\"properties.name\":{\"properties\":{\"type\":{\"type\":\"string\"},\"minLength\":{\"type\":\"integer\"}},\"type\":\"object\"},\"properties.age\":{\"properties\":{\"type\":{\"type\":\"string\"},\"minimum\":{\"type\":\"integer\"}},\"type\":\"object\"},\"properties.email\":{\"properties\":{\"type\":{\"type\":\"string\"},\"format\":{\"type\":\"string\"}},\"type\":\"object\"}}}\n",
+    "stderr": "",
+    "error": null
+  }
+}

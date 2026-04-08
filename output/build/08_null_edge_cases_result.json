@@ -1,0 +1,11 @@
+{
+  "test_file": "test/08_null_edge_cases.json",
+  "timestamp": "20260408_114347",
+  "result": {
+    "command": "php bin/json-cli build-schema test/08_null_edge_cases.json",
+    "returncode": 0,
+    "stdout": "{\"properties\":{\"type\":{\"type\":\"null\"},\"properties\":{\"type\":\"null\"},\"definitions\":{\"$ref\":\"#/definitions/definitions\"},\"required\":{\"type\":\"null\"},\"additionalProperties\":{\"type\":\"null\"}},\"type\":\"object\",\"definitions\":{\"definitions\":{\"properties\":{\"nullTest\":{\"$ref\":\"#/definitions/definitions.nullTest\"}},\"type\":\"object\"},\"definitions.nullTest\":{\"properties\":{\"type\":{\"type\":\"string\"},\"enum\":{\"items\":{\"type\":[\"null\",\"string\",\"boolean\",\"integer\"]},\"type\":\"array\"},\"default\":{\"type\":\"null\"},\"minLength\":{\"type\":\"null\"},\"pattern\":{\"type\":\"null\"},\"$ref\":{\"type\":\"null\"}},\"type\":\"object\"}}}\n",
+    "stderr": "",
+    "error": null
+  }
+}

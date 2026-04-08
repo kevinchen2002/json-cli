@@ -1,0 +1,25 @@
+{
+  "type": "object",
+  "properties": {
+    "overflow_string": {
+      "type": "string",
+      "minLength": 9223372036854775808,
+      "maxLength": 18446744073709551615
+    },
+    "overflow_array": {
+      "type": "array",
+      "minItems": 9223372036854775807,
+      "maxItems": 18446744073709551615
+    },
+    "overflow_integer": {
+      "type": "integer",
+      "minimum": -9223372036854775809,
+      "maximum": 9223372036854775808
+    },
+    "overflow_number": {
+      "type": "number",
+      "minimum": -1.7976931348623158e+308,
+      "maximum": 1.7976931348623158e+308
+    }
+  }
+}

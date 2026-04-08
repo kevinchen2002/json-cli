@@ -1,0 +1,9 @@
+Test: test/02_duplicate_keys.json
+Command: php bin/json-cli validate-schema test/02_duplicate_keys.json
+Return Code: 0
+Timestamp: 20260408_114309
+
+--- STDOUT ---
+Data is valid
+
+--- STDERR ---

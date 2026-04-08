@@ -1,0 +1,11 @@
+{
+  "test_file": "test/14_schema_bomb.json",
+  "timestamp": "20260408_114351",
+  "result": {
+    "command": "php bin/json-cli build-schema test/14_schema_bomb.json",
+    "returncode": 0,
+    "stdout": "{\"properties\":{\"$schema\":{\"type\":\"string\"},\"type\":{\"type\":\"string\"},\"items\":{\"$ref\":\"#/definitions/items\"},\"minItems\":{\"type\":\"integer\"}},\"type\":\"object\",\"definitions\":{\"items\":{\"properties\":{\"type\":{\"type\":\"string\"},\"items\":{\"$ref\":\"#/definitions/items.items\"},\"minItems\":{\"type\":\"integer\"}},\"type\":\"object\"},\"items.items\":{\"properties\":{\"type\":{\"type\":\"string\"},\"items\":{\"$ref\":\"#/definitions/items.items.items\"},\"minItems\":{\"type\":\"integer\"}},\"type\":\"object\"},\"items.items.items\":{\"properties\":{\"type\":{\"type\":\"string\"},\"items\":{\"$ref\":\"#/definitions/items.items.items.items\"},\"minItems\":{\"type\":\"integer\"}},\"type\":\"object\"},\"items.items.items.items\":{\"properties\":{\"type\":{\"type\":\"string\"},\"items\":{\"$ref\":\"#/definitions/items.items.items.items.items\"},\"minItems\":{\"type\":\"integer\"}},\"type\":\"object\"},\"items.items.items.items.items\":{\"properties\":{\"type\":{\"type\":\"string\"},\"items\":{\"$ref\":\"#/definitions/items.items.items.items.items.items\"},\"minItems\":{\"type\":\"integer\"}},\"type\":\"object\"},\"items.items.items.items.items.items\":{\"properties\":{\"type\":{\"type\":\"string\"},\"items\":{\"$ref\":\"#/definitions/items.items.items.items.items.items.items\"},\"minItems\":{\"type\":\"integer\"}},\"type\":\"object\"},\"items.items.items.items.items.items.items\":{\"properties\":{\"type\":{\"type\":\"string\"},\"minLength\":{\"type\":\"integer\"}},\"type\":\"object\"}}}\n",
+    "stderr": "",
+    "error": null
+  }
+}

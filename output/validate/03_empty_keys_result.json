@@ -1,0 +1,11 @@
+{
+  "test_file": "test/03_empty_keys.json",
+  "timestamp": "20260408_114310",
+  "result": {
+    "command": "php bin/json-cli validate-schema test/03_empty_keys.json",
+    "returncode": 0,
+    "stdout": "Data is valid\n",
+    "stderr": "",
+    "error": null
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "test_file": "test/05_escape_injection.json",
+  "timestamp": "20260408_114312",
+  "result": {
+    "command": "php bin/json-cli validate-schema test/05_escape_injection.json",
+    "returncode": 1,
+    "stdout": "Data is invalid\nInvalid regex: ^[a-zA-Z\"\n\\]+$ at #->properties:properties->additionalProperties:name\"\n->properties:pattern\n",
+    "stderr": "",
+    "error": null
+  }
+}

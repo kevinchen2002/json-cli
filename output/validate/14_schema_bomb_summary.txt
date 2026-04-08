@@ -1,0 +1,9 @@
+Test: test/14_schema_bomb.json
+Command: php bin/json-cli validate-schema test/14_schema_bomb.json
+Return Code: 0
+Timestamp: 20260408_114318
+
+--- STDOUT ---
+Data is valid
+
+--- STDERR ---

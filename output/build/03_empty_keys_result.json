@@ -1,0 +1,11 @@
+{
+  "test_file": "test/03_empty_keys.json",
+  "timestamp": "20260408_114343",
+  "result": {
+    "command": "php bin/json-cli build-schema test/03_empty_keys.json",
+    "returncode": 0,
+    "stdout": "{\"properties\":{\"type\":{\"type\":\"string\"},\"properties\":{\"$ref\":\"#/definitions/properties\"}},\"type\":\"object\",\"definitions\":{\"properties\":{\"properties\":{\"\":{\"$ref\":\"#/definitions/properties.\"},\"   \":{\"$ref\":\"#/definitions/properties.   \"},\"\\n\":{\"$ref\":\"#/definitions/properties.\\n\"}},\"type\":\"object\"},\"properties.\":{\"properties\":{\"type\":{\"type\":\"string\"}},\"type\":\"object\"},\"properties.   \":{\"properties\":{\"type\":{\"type\":\"string\"}},\"type\":\"object\"},\"properties.\\n\":{\"properties\":{\"type\":{\"type\":\"string\"}},\"type\":\"object\"}}}\n",
+    "stderr": "",
+    "error": null
+  }
+}

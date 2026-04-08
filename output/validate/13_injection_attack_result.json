@@ -1,0 +1,11 @@
+{
+  "test_file": "test/13_injection_attack.json",
+  "timestamp": "20260408_114318",
+  "result": {
+    "command": "php bin/json-cli validate-schema test/13_injection_attack.json",
+    "returncode": 1,
+    "stdout": "Data is invalid\nNo valid results for anyOf {\n  0: Enum failed, enum: [\"array\",\"boolean\",\"integer\",\"null\",\"number\",\"object\",\"string\"], data: \"function\" at #->properties:properties->additionalProperties:__proto__->properties:properties->additionalProperties:constructor->properties:type->anyOf[0]\n  1: Array expected, \"function\" received at #->properties:properties->additionalProperties:__proto__->properties:properties->additionalProperties:constructor->properties:type->anyOf[1]\n} at #->properties:properties->additionalProperties:__proto__->properties:properties->additionalProperties:constructor->properties:type\n",
+    "stderr": "",
+    "error": null
+  }
+}

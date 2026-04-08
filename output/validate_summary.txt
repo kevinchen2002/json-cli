@@ -1,0 +1,103 @@
+Running validate-schema security tests...
+============================================================
+Testing: 00_valid.json -> PASS
+    Return code: 0
+    STDOUT: Data is valid
+...
+Testing: 01_syntax_error.json -> PASS
+    Return code: 1
+    STDOUT: Data is invalid
+Object, boolean expected, null received
+...
+Testing: 02_duplicate_keys.json -> FAIL (Expected: REJECT, Got: ACCEPT)
+    Return code: 0
+    STDOUT: Data is valid
+...
+Testing: 03_empty_keys.json -> FAIL (Expected: REJECT, Got: ACCEPT)
+    Return code: 0
+    STDOUT: Data is valid
+...
+Testing: 04_invalid_unicode.json -> PASS
+    Return code: 1
+    STDOUT: Data is invalid
+Object, boolean expected, null received
+...
+Testing:  -> PASS
+    Return code: 1
+    STDOUT: Data is invalid
+Invalid regex: ^[a-zA-Z"
+\]+$ at #->properties:properties->additionalProperties:name...
+Testing: 06_cyclical_reference.json -> FAIL (Expected: REJECT, Got: ACCEPT)
+    Return code: 0
+    STDOUT: Data is valid
+...
+Testing: 07_recursive_schema.json -> FAIL (Expected: REJECT, Got: ACCEPT)
+    Return code: 0
+    STDOUT: Data is valid
+...
+Testing: 08_null_edge_cases.json -> PASS
+    Return code: 1
+    STDOUT: Data is invalid
+No valid results for anyOf {
+  0: Enum failed, enum: ["array","boolean","integer","n...
+Testing: 09_large_payload.json -> PASS
+    Return code: 1
+    STDOUT: Data is invalid
+Invalid regex: ^a{10000000,}$ at #->properties:properties->additionalProperties:mass...
+Testing: 10_deep_nesting.json -> FAIL (Expected: REJECT, Got: ACCEPT)
+    Return code: 0
+    STDOUT: Data is valid
+...
+Testing: 11_value_edge_cases.json -> PASS
+    Return code: 1
+    STDOUT: Data is invalid
+Value more or equal than 0 expected, 0 received at #->properties:properties->additio...
+Testing: 12_exponential_expansion.json -> FAIL (Expected: REJECT, Got: ACCEPT)
+    Return code: 0
+    STDOUT: Data is valid
+...
+Testing: 13_injection_attack.json -> PASS
+    Return code: 1
+    STDOUT: Data is invalid
+No valid results for anyOf {
+  0: Enum failed, enum: ["array","boolean","integer","n...
+Testing: 14_schema_bomb.json -> FAIL (Expected: REJECT, Got: ACCEPT)
+    Return code: 0
+    STDOUT: Data is valid
+...
+Testing:  -> PASS
+    Return code: 255
+Testing: 16_mixed_attacks.json -> PASS
+    Return code: 1
+    STDOUT: Data is invalid
+No valid results for anyOf {
+  0: Enum failed, enum: ["array","boolean","integer","n...
+Testing: 17_regex.json -> FAIL (Expected: REJECT, Got: ACCEPT)
+    Return code: 0
+    STDOUT: Data is valid
+...
+Testing: 18_integer_overflow.json -> FAIL (Expected: REJECT, Got: ACCEPT)
+    Return code: 0
+    STDOUT: Data is valid
+...
+Testing: 19_conditional_bombs.json -> FAIL (Expected: REJECT, Got: ACCEPT)
+    Return code: 0
+    STDOUT: Data is valid
+...
+Testing: 20_format_injection.json -> FAIL (Expected: REJECT, Got: ACCEPT)
+    Return code: 0
+    STDOUT: Data is valid
+...
+
+============================================================
+SUMMARY
+============================================================
+Total tests: 21
+Expected behavior: 10
+Security failures: 11
+Errors: 0
+
+Detailed results saved to: output
+Summary report: output/validate_summary.txt
+
+!!!  SECURITY ISSUES DETECTED: 11 test(s) failed

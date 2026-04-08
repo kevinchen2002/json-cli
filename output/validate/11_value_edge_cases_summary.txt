@@ -1,0 +1,10 @@
+Test: test/11_value_edge_cases.json
+Command: php bin/json-cli validate-schema test/11_value_edge_cases.json
+Return Code: 1
+Timestamp: 20260408_114316
+
+--- STDOUT ---
+Data is invalid
+Value more or equal than 0 expected, 0 received at #->properties:properties->additionalProperties:scientificNotation->properties:multipleOf
+
+--- STDERR ---

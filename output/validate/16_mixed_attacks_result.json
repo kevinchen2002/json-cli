@@ -1,0 +1,11 @@
+{
+  "test_file": "test/16_mixed_attacks.json",
+  "timestamp": "20260408_114320",
+  "result": {
+    "command": "php bin/json-cli validate-schema test/16_mixed_attacks.json",
+    "returncode": 1,
+    "stdout": "Data is invalid\nNo valid results for anyOf {\n  0: Enum failed, enum: [\"array\",\"boolean\",\"integer\",\"null\",\"number\",\"object\",\"string\"], data: null at #->properties:type->anyOf[0]\n  1: Array expected, null received at #->properties:type->anyOf[1]\n} at #->properties:type\n",
+    "stderr": "",
+    "error": null
+  }
+}

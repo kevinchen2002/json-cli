@@ -1,0 +1,9 @@
+Test: test/04_invalid_unicode.json
+Command: php bin/json-cli build-schema test/04_invalid_unicode.json
+Return Code: 0
+Timestamp: 20260408_114344
+
+--- STDOUT ---
+{"type":"null"}
+
+--- STDERR ---

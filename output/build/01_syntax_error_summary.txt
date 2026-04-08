@@ -1,0 +1,9 @@
+Test: test/01_syntax_error.json
+Command: php bin/json-cli build-schema test/01_syntax_error.json
+Return Code: 0
+Timestamp: 20260408_114341
+
+--- STDOUT ---
+{"type":"null"}
+
+--- STDERR ---

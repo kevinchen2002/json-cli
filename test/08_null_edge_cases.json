@@ -1,0 +1,16 @@
+{
+  "type": null,
+  "properties": null,
+  "definitions": {
+    "nullTest": {
+      "type": "null",
+      "enum": [null, "", false, 0],
+      "default": null,
+      "minLength": null,
+      "pattern": null,
+      "$ref": null
+    }
+  },
+  "required": null,
+  "additionalProperties": null
+}

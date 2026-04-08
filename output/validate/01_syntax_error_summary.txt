@@ -1,0 +1,10 @@
+Test: test/01_syntax_error.json
+Command: php bin/json-cli validate-schema test/01_syntax_error.json
+Return Code: 1
+Timestamp: 20260408_114309
+
+--- STDOUT ---
+Data is invalid
+Object, boolean expected, null received
+
+--- STDERR ---

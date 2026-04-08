@@ -1,0 +1,9 @@
+Test: test/18_integer_overflow.json
+Command: php bin/json-cli validate-schema test/18_integer_overflow.json
+Return Code: 0
+Timestamp: 20260408_114322
+
+--- STDOUT ---
+Data is valid
+
+--- STDERR ---

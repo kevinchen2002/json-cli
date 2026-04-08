@@ -1,0 +1,13 @@
+Test: test/16_mixed_attacks.json
+Command: php bin/json-cli validate-schema test/16_mixed_attacks.json
+Return Code: 1
+Timestamp: 20260408_114320
+
+--- STDOUT ---
+Data is invalid
+No valid results for anyOf {
+  0: Enum failed, enum: ["array","boolean","integer","null","number","object","string"], data: null at #->properties:type->anyOf[0]
+  1: Array expected, null received at #->properties:type->anyOf[1]
+} at #->properties:type
+
+--- STDERR ---

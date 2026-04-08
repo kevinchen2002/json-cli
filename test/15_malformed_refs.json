@@ -1,0 +1,24 @@
+{
+  "type": "object",
+  "properties": {
+    "badRef1": {
+      "$ref": "../../../etc/passwd"
+    },
+    "badRef2": {
+      "$ref": "file:///etc/passwd"
+    },
+    "badRef3": {
+      "$ref": "http://evil.com/malicious.json"
+    },
+    "badRef4": {
+      "$ref": "#/definitions/nonexistent"
+    },
+    "badRef5": {
+      "$ref": "javascript:alert(1)"
+    },
+    "badRef6": {
+      "$ref": "data:text/javascript,alert(1)"
+    }
+  },
+  "definitions": {}
+}

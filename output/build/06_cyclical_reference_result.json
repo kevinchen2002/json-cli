@@ -1,0 +1,11 @@
+{
+  "test_file": "test/06_cyclical_reference.json",
+  "timestamp": "20260408_114345",
+  "result": {
+    "command": "php bin/json-cli build-schema test/06_cyclical_reference.json",
+    "returncode": 0,
+    "stdout": "{\"properties\":{\"type\":{\"type\":\"string\"},\"definitions\":{\"$ref\":\"#/definitions/definitions\"},\"$ref\":{\"type\":\"string\"}},\"type\":\"object\",\"definitions\":{\"definitions\":{\"properties\":{\"A\":{\"$ref\":\"#/definitions/definitions.A\"},\"B\":{\"$ref\":\"#/definitions/definitions.B\"}},\"type\":\"object\"},\"definitions.A\":{\"properties\":{\"$ref\":{\"type\":\"string\"}},\"type\":\"object\"},\"definitions.B\":{\"properties\":{\"$ref\":{\"type\":\"string\"}},\"type\":\"object\"}}}\n",
+    "stderr": "",
+    "error": null
+  }
+}

@@ -1,0 +1,9 @@
+Test: test/13_injection_attack.json
+Command: php bin/json-cli build-schema test/13_injection_attack.json
+Return Code: 0
+Timestamp: 20260408_114350
+
+--- STDOUT ---
+{"properties":{"type":{"type":"string"},"properties":{"$ref":"#/definitions/properties"},"patternProperties":{"$ref":"#/definitions/patternProperties"}},"type":"object","definitions":{"properties":{"properties":{"__proto__":{"$ref":"#/definitions/properties.__proto__"},"constructor":{"$ref":"#/definitions/properties.constructor"},"toString":{"$ref":"#/definitions/properties.toString"}},"type":"object"},"properties.__proto__":{"properties":{"type":{"type":"string"},"properties":{"$ref":"#/definitions/properties.__proto__.properties"}},"type":"object"},"properties.__proto__.properties":{"properties":{"constructor":{"$ref":"#/definitions/properties.__proto__.properties.constructor"}},"type":"object"},"properties.__proto__.properties.constructor":{"properties":{"type":{"type":"string"}},"type":"object"},"properties.constructor":{"properties":{"type":{"type":"string"},"pattern":{"type":"string"}},"type":"object"},"properties.toString":{"properties":{"type":{"type":"string"},"format":{"type":"string"}},"type":"object"},"patternProperties":{"properties":{".*eval.*":{"$ref":"#/definitions/patternProperties..*eval.*"},".*script.*":{"$ref":"#/definitions/patternProperties..*script.*"},".*alert.*":{"$ref":"#/definitions/patternProperties..*alert.*"}},"type":"object"},"patternProperties..*eval.*":{"properties":{"type":{"type":"string"}},"type":"object"},"patternProperties..*script.*":{"properties":{"type":{"type":"string"}},"type":"object"},"patternProperties..*alert.*":{"properties":{"type":{"type":"string"}},"type":"object"}}}
+
+--- STDERR ---

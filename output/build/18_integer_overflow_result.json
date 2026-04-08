@@ -1,0 +1,11 @@
+{
+  "test_file": "test/18_integer_overflow.json",
+  "timestamp": "20260408_114354",
+  "result": {
+    "command": "php bin/json-cli build-schema test/18_integer_overflow.json",
+    "returncode": 0,
+    "stdout": "{\"properties\":{\"type\":{\"type\":\"string\"},\"properties\":{\"$ref\":\"#/definitions/properties\"}},\"type\":\"object\",\"definitions\":{\"properties\":{\"properties\":{\"overflow_string\":{\"$ref\":\"#/definitions/properties.overflow_string\"},\"overflow_array\":{\"$ref\":\"#/definitions/properties.overflow_array\"},\"overflow_integer\":{\"$ref\":\"#/definitions/properties.overflow_integer\"},\"overflow_number\":{\"$ref\":\"#/definitions/properties.overflow_number\"}},\"type\":\"object\"},\"properties.overflow_string\":{\"properties\":{\"type\":{\"type\":\"string\"},\"minLength\":{\"type\":\"number\"},\"maxLength\":{\"type\":\"number\"}},\"type\":\"object\"},\"properties.overflow_array\":{\"properties\":{\"type\":{\"type\":\"string\"},\"minItems\":{\"type\":\"integer\"},\"maxItems\":{\"type\":\"number\"}},\"type\":\"object\"},\"properties.overflow_integer\":{\"properties\":{\"type\":{\"type\":\"string\"},\"minimum\":{\"type\":\"number\"},\"maximum\":{\"type\":\"number\"}},\"type\":\"object\"},\"properties.overflow_number\":{\"properties\":{\"type\":{\"type\":\"string\"},\"minimum\":{\"type\":\"number\"},\"maximum\":{\"type\":\"number\"}},\"type\":\"object\"}}}\n",
+    "stderr": "",
+    "error": null
+  }
+}

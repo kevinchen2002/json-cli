@@ -1,0 +1,11 @@
+{
+  "test_file": "test/18_integer_overflow.json",
+  "timestamp": "20260408_114322",
+  "result": {
+    "command": "php bin/json-cli validate-schema test/18_integer_overflow.json",
+    "returncode": 0,
+    "stdout": "Data is valid\n",
+    "stderr": "",
+    "error": null
+  }
+}

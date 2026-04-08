@@ -1,0 +1,14 @@
+{
+  "type": "object",
+  "properties": {
+    "": {
+      "type": "string"
+    },
+    "   ": {
+      "type": "integer"
+    },
+    "\n": {
+      "type": "boolean"
+    }
+  }
+}

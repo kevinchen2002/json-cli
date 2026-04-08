@@ -1,0 +1,12 @@
+Test: test/05_escape_injection.json
+Command: php bin/json-cli validate-schema test/05_escape_injection.json
+Return Code: 1
+Timestamp: 20260408_114312
+
+--- STDOUT ---
+Data is invalid
+Invalid regex: ^[a-zA-Z"
+\]+$ at #->properties:properties->additionalProperties:name"
+->properties:pattern
+
+--- STDERR ---

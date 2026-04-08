@@ -1,0 +1,11 @@
+{
+  "test_file": "test/09_large_payload.json",
+  "timestamp": "20260408_114315",
+  "result": {
+    "command": "php bin/json-cli validate-schema test/09_large_payload.json",
+    "returncode": 1,
+    "stdout": "Data is invalid\nInvalid regex: ^a{10000000,}$ at #->properties:properties->additionalProperties:massiveString->properties:pattern\n",
+    "stderr": "",
+    "error": null
+  }
+}

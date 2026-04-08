@@ -1,0 +1,11 @@
+{
+  "test_file": "test/11_value_edge_cases.json",
+  "timestamp": "20260408_114316",
+  "result": {
+    "command": "php bin/json-cli validate-schema test/11_value_edge_cases.json",
+    "returncode": 1,
+    "stdout": "Data is invalid\nValue more or equal than 0 expected, 0 received at #->properties:properties->additionalProperties:scientificNotation->properties:multipleOf\n",
+    "stderr": "",
+    "error": null
+  }
+}

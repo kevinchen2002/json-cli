@@ -1,0 +1,43 @@
+{
+  "__proto__": {
+    "type": "object",
+    "properties": {
+      "level1": {
+        "type": "object",
+        "properties": {
+          "level2": {
+            "allOf": [
+              {"$ref": "#/definitions/bomb1"},
+              {"$ref": "#/definitions/bomb2"}
+            ]
+          }
+        }
+      }
+    }
+  },
+  "type": null,
+  "": "",
+  "definitions": {
+    "bomb1": {
+      "type": "array",
+      "items": {"$ref": "#/definitions/bomb2"},
+      "minItems": 10000
+    },
+    "bomb2": {
+      "allOf": [
+        {"$ref": "#/definitions/bomb1"},
+        {"type": "string", "minLength": 10000}
+      ]
+    }
+  },
+  "patternProperties": {
+    ".*<script.*": {"type": "string"},
+    ".*eval.*": {"$ref": "../../../etc/passwd"}
+  },
+  "properties": {
+    "field\uD800\uDC00": {
+      "type": "number",
+      "minimum": 1.7976931348623157e308
+    }
+  }
+}

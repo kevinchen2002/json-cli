@@ -1,0 +1,12 @@
+{
+  "type": "object",
+  "properties": {
+    "name\"\n": {
+      "type": "string",
+      "pattern": "^[a-zA-Z\"\n\\]+$"
+    },
+    "script\u003cscript\u003ealert(1)\u003c/script\u003e": {
+      "type": "string"
+    }
+  }
+}

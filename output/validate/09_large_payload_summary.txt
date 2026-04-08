@@ -1,0 +1,10 @@
+Test: test/09_large_payload.json
+Command: php bin/json-cli validate-schema test/09_large_payload.json
+Return Code: 1
+Timestamp: 20260408_114315
+
+--- STDOUT ---
+Data is invalid
+Invalid regex: ^a{10000000,}$ at #->properties:properties->additionalProperties:massiveString->properties:pattern
+
+--- STDERR ---

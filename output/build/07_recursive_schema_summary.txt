@@ -1,0 +1,9 @@
+Test: test/07_recursive_schema.json
+Command: php bin/json-cli build-schema test/07_recursive_schema.json
+Return Code: 0
+Timestamp: 20260408_114346
+
+--- STDOUT ---
+{"properties":{"type":{"type":"string"},"properties":{"$ref":"#/definitions/properties"}},"type":"object","definitions":{"properties":{"properties":{"name":{"$ref":"#/definitions/properties.name"},"child":{"$ref":"#/definitions/properties.child"},"children":{"$ref":"#/definitions/properties.children"}},"type":"object"},"properties.name":{"properties":{"type":{"type":"string"}},"type":"object"},"properties.child":{"properties":{"$ref":{"type":"string"}},"type":"object"},"properties.children":{"properties":{"type":{"type":"string"},"items":{"$ref":"#/definitions/properties.children.items"}},"type":"object"},"properties.children.items":{"properties":{"$ref":{"type":"string"}},"type":"object"}}}
+
+--- STDERR ---
