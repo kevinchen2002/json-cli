@@ -1,11 +1,21 @@
 {
   "test_file": "test/15_malformed_refs.json",
-  "timestamp": "20260408_114352",
+  "timestamp": "20260408_121904",
   "result": {
     "command": "php bin/json-cli build-schema test/15_malformed_refs.json",
     "returncode": 0,
     "stdout": "{\"properties\":{\"type\":{\"type\":\"string\"},\"properties\":{\"$ref\":\"#/definitions/properties\"},\"definitions\":{\"$ref\":\"#/definitions/definitions\"}},\"type\":\"object\",\"definitions\":{\"properties\":{\"properties\":{\"badRef1\":{\"$ref\":\"#/definitions/properties.badRef1\"},\"badRef2\":{\"$ref\":\"#/definitions/properties.badRef2\"},\"badRef3\":{\"$ref\":\"#/definitions/properties.badRef3\"},\"badRef4\":{\"$ref\":\"#/definitions/properties.badRef4\"},\"badRef5\":{\"$ref\":\"#/definitions/properties.badRef5\"},\"badRef6\":{\"$ref\":\"#/definitions/properties.badRef6\"}},\"type\":\"object\"},\"properties.badRef1\":{\"properties\":{\"$ref\":{\"type\":\"string\"}},\"type\":\"object\"},\"properties.badRef2\":{\"properties\":{\"$ref\":{\"type\":\"string\"}},\"type\":\"object\"},\"properties.badRef3\":{\"properties\":{\"$ref\":{\"type\":\"string\"}},\"type\":\"object\"},\"properties.badRef4\":{\"properties\":{\"$ref\":{\"type\":\"string\"}},\"type\":\"object\"},\"properties.badRef5\":{\"properties\":{\"$ref\":{\"type\":\"string\"}},\"type\":\"object\"},\"properties.badRef6\":{\"properties\":{\"$ref\":{\"type\":\"string\"}},\"type\":\"object\"},\"definitions\":{\"properties\":{},\"type\":\"object\"}}}\n",
     "stderr": "",
-    "error": null
+    "error": null,
+    "execution_time_seconds": 0.781,
+    "timed_out": false,
+    "timeout_seconds": 30,
+    "resource_stats": {
+      "avg_cpu_percent": 9.9875,
+      "max_cpu_percent": 19.9,
+      "avg_memory_mb": 17.390625,
+      "peak_memory_mb": 20.625,
+      "samples": 8
+    }
   }
 }

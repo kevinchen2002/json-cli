@@ -1,11 +1,21 @@
 {
   "test_file": "test/16_mixed_attacks.json",
-  "timestamp": "20260408_114353",
+  "timestamp": "20260408_121905",
   "result": {
     "command": "php bin/json-cli build-schema test/16_mixed_attacks.json",
     "returncode": 0,
     "stdout": "{\"properties\":{\"__proto__\":{\"$ref\":\"#/definitions/__proto__\"},\"type\":{\"type\":\"null\"},\"\":{\"type\":\"string\"},\"definitions\":{\"$ref\":\"#/definitions/definitions\"},\"patternProperties\":{\"$ref\":\"#/definitions/patternProperties\"},\"properties\":{\"$ref\":\"#/definitions/properties\"}},\"type\":\"object\",\"definitions\":{\"__proto__\":{\"properties\":{\"type\":{\"type\":\"string\"},\"properties\":{\"$ref\":\"#/definitions/__proto__.properties\"}},\"type\":\"object\"},\"__proto__.properties\":{\"properties\":{\"level1\":{\"$ref\":\"#/definitions/__proto__.properties.level1\"}},\"type\":\"object\"},\"__proto__.properties.level1\":{\"properties\":{\"type\":{\"type\":\"string\"},\"properties\":{\"$ref\":\"#/definitions/__proto__.properties.level1.properties\"}},\"type\":\"object\"},\"__proto__.properties.level1.properties\":{\"properties\":{\"level2\":{\"$ref\":\"#/definitions/__proto__.properties.level1.properties.level2\"}},\"type\":\"object\"},\"__proto__.properties.level1.properties.level2\":{\"properties\":{\"allOf\":{\"items\":{\"$ref\":\"#/definitions/__proto__.properties.level1.properties.level2.allOf.element\"},\"type\":\"array\"}},\"type\":\"object\"},\"__proto__.properties.level1.properties.level2.allOf.element\":{\"properties\":{\"$ref\":{\"type\":\"string\"}},\"type\":\"object\"},\"definitions\":{\"properties\":{\"bomb1\":{\"$ref\":\"#/definitions/definitions.bomb1\"},\"bomb2\":{\"$ref\":\"#/definitions/definitions.bomb2\"}},\"type\":\"object\"},\"definitions.bomb1\":{\"properties\":{\"type\":{\"type\":\"string\"},\"items\":{\"$ref\":\"#/definitions/definitions.bomb1.items\"},\"minItems\":{\"type\":\"integer\"}},\"type\":\"object\"},\"definitions.bomb1.items\":{\"properties\":{\"$ref\":{\"type\":\"string\"}},\"type\":\"object\"},\"definitions.bomb2\":{\"properties\":{\"allOf\":{\"items\":{\"$ref\":\"#/definitions/definitions.bomb2.allOf.element\"},\"type\":\"array\"}},\"type\":\"object\"},\"definitions.bomb2.allOf.element\":{\"properties\":{\"$ref\":{\"type\":\"string\"},\"type\":{\"type\":\"string\"},\"minLength\":{\"type\":\"integer\"}},\"type\":\"object\"},\"patternProperties\":{\"properties\":{\".*<script.*\":{\"$ref\":\"#/definitions/patternProperties..*<script.*\"},\".*eval.*\":{\"$ref\":\"#/definitions/patternProperties..*eval.*\"}},\"type\":\"object\"},\"patternProperties..*<script.*\":{\"properties\":{\"type\":{\"type\":\"string\"}},\"type\":\"object\"},\"patternProperties..*eval.*\":{\"properties\":{\"$ref\":{\"type\":\"string\"}},\"type\":\"object\"},\"properties\":{\"properties\":{\"field\ud800\udc00\":{\"$ref\":\"#/definitions/properties.field\ud800\udc00\"}},\"type\":\"object\"},\"properties.field\ud800\udc00\":{\"properties\":{\"type\":{\"type\":\"string\"},\"minimum\":{\"type\":\"number\"}},\"type\":\"object\"}}}\n",
     "stderr": "",
-    "error": null
+    "error": null,
+    "execution_time_seconds": 0.744,
+    "timed_out": false,
+    "timeout_seconds": 30,
+    "resource_stats": {
+      "avg_cpu_percent": 9.975,
+      "max_cpu_percent": 19.9,
+      "avg_memory_mb": 17.75,
+      "peak_memory_mb": 20.875,
+      "samples": 8
+    }
   }
 }

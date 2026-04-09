@@ -1,11 +1,21 @@
 {
   "test_file": "test/01_syntax_error.json",
-  "timestamp": "20260408_114341",
+  "timestamp": "20260408_121853",
   "result": {
     "command": "php bin/json-cli build-schema test/01_syntax_error.json",
     "returncode": 0,
     "stdout": "{\"type\":\"null\"}\n",
     "stderr": "",
-    "error": null
+    "error": null,
+    "execution_time_seconds": 0.721,
+    "timed_out": false,
+    "timeout_seconds": 30,
+    "resource_stats": {
+      "avg_cpu_percent": 9.962499999999999,
+      "max_cpu_percent": 19.9,
+      "avg_memory_mb": 17.53125,
+      "peak_memory_mb": 20.625,
+      "samples": 8
+    }
   }
 }

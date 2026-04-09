@@ -1,7 +1,15 @@
 Test: test/00_valid.json
 Command: php bin/json-cli validate-schema test/00_valid.json
 Return Code: 0
-Timestamp: 20260408_114308
+Execution Time: 0.719s
+
+--- RESOURCE USAGE ---
+Peak Memory: 20.5 MB
+Avg Memory: 17.4 MB
+Max CPU: 19.9%
+Avg CPU: 11.2%
+Samples: 8
+Timestamp: 20260408_121827
 
 --- STDOUT ---
 Data is valid

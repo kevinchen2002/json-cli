@@ -1,7 +1,15 @@
 Test: test/16_mixed_attacks.json
 Command: php bin/json-cli validate-schema test/16_mixed_attacks.json
 Return Code: 1
-Timestamp: 20260408_114320
+Execution Time: 0.751s
+
+--- RESOURCE USAGE ---
+Peak Memory: 20.6 MB
+Avg Memory: 17.5 MB
+Max CPU: 19.9%
+Avg CPU: 10.0%
+Samples: 8
+Timestamp: 20260408_121839
 
 --- STDOUT ---
 Data is invalid

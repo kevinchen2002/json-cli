@@ -1,11 +1,21 @@
 {
   "test_file": "test/10_deep_nesting.json",
-  "timestamp": "20260408_114315",
+  "timestamp": "20260408_121835",
   "result": {
     "command": "php bin/json-cli validate-schema test/10_deep_nesting.json",
     "returncode": 0,
     "stdout": "Data is valid\n",
     "stderr": "",
-    "error": null
+    "error": null,
+    "execution_time_seconds": 0.707,
+    "timed_out": false,
+    "timeout_seconds": 30,
+    "resource_stats": {
+      "avg_cpu_percent": 9.975,
+      "max_cpu_percent": 19.9,
+      "avg_memory_mb": 16.953125,
+      "peak_memory_mb": 20.375,
+      "samples": 8
+    }
   }
 }

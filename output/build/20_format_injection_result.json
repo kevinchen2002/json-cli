@@ -1,11 +1,21 @@
 {
   "test_file": "test/20_format_injection.json",
-  "timestamp": "20260408_114356",
+  "timestamp": "20260408_121908",
   "result": {
     "command": "php bin/json-cli build-schema test/20_format_injection.json",
     "returncode": 0,
     "stdout": "{\"properties\":{\"type\":{\"type\":\"string\"},\"properties\":{\"$ref\":\"#/definitions/properties\"}},\"type\":\"object\",\"definitions\":{\"properties\":{\"properties\":{\"format_string\":{\"$ref\":\"#/definitions/properties.format_string\"},\"format_specifiers\":{\"$ref\":\"#/definitions/properties.format_specifiers\"},\"format_crash\":{\"$ref\":\"#/definitions/properties.format_crash\"}},\"type\":\"object\"},\"properties.format_string\":{\"properties\":{\"type\":{\"type\":\"string\"},\"format\":{\"type\":\"string\"}},\"type\":\"object\"},\"properties.format_specifiers\":{\"properties\":{\"type\":{\"type\":\"string\"},\"format\":{\"type\":\"string\"}},\"type\":\"object\"},\"properties.format_crash\":{\"properties\":{\"type\":{\"type\":\"string\"},\"format\":{\"type\":\"string\"}},\"type\":\"object\"}}}\n",
     "stderr": "",
-    "error": null
+    "error": null,
+    "execution_time_seconds": 0.776,
+    "timed_out": false,
+    "timeout_seconds": 30,
+    "resource_stats": {
+      "avg_cpu_percent": 9.9875,
+      "max_cpu_percent": 19.9,
+      "avg_memory_mb": 17.3125,
+      "peak_memory_mb": 20.25,
+      "samples": 8
+    }
   }
 }

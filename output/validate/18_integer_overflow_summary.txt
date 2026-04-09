@@ -1,7 +1,15 @@
 Test: test/18_integer_overflow.json
 Command: php bin/json-cli validate-schema test/18_integer_overflow.json
 Return Code: 0
-Timestamp: 20260408_114322
+Execution Time: 0.711s
+
+--- RESOURCE USAGE ---
+Peak Memory: 21.0 MB
+Avg Memory: 17.8 MB
+Max CPU: 19.9%
+Avg CPU: 10.0%
+Samples: 8
+Timestamp: 20260408_121841
 
 --- STDOUT ---
 Data is valid

@@ -17,7 +17,7 @@ This file documents the purpose and attack vectors for each test case in the sec
 **05_escape_injection.json** - Escape sequences and XSS  
 **13_injection_attack.json** - Prototype pollution  
 **15_malformed_refs.json** - File traversal and remote execution  
-**20_format_injection.json** - Format string and template injection
+**20_format_injection.json** - Format string attacks
 
 ### Denial of Service (DoS) Attacks
 **06_cyclical_reference.json** - Reference loops  
@@ -142,9 +142,9 @@ This file documents the purpose and attack vectors for each test case in the sec
 **Description:** if/then/else with recursive reference loops creating exponential complexity
 
 ### 20_format_injection.json
-**Purpose:** Test format string and template injection  
-**Attack Vector:** Code injection via format strings  
-**Description:** Format specifiers
+**Purpose:** Test format string injection attacks  
+**Attack Vector:** Format string vulnerabilities  
+**Description:** Format specifiers like %s, %x, %n that can leak memory or cause crashes
 
 ## Expected Behavior
 

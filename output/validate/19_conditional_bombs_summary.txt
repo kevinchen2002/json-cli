@@ -1,7 +1,15 @@
 Test: test/19_conditional_bombs.json
 Command: php bin/json-cli validate-schema test/19_conditional_bombs.json
 Return Code: 0
-Timestamp: 20260408_114323
+Execution Time: 0.738s
+
+--- RESOURCE USAGE ---
+Peak Memory: 20.6 MB
+Avg Memory: 17.5 MB
+Max CPU: 19.9%
+Avg CPU: 10.0%
+Samples: 8
+Timestamp: 20260408_121841
 
 --- STDOUT ---
 Data is valid

@@ -1,11 +1,21 @@
 {
   "test_file": "test/11_value_edge_cases.json",
-  "timestamp": "20260408_114349",
+  "timestamp": "20260408_121901",
   "result": {
     "command": "php bin/json-cli build-schema test/11_value_edge_cases.json",
     "returncode": 0,
     "stdout": "{\"properties\":{\"type\":{\"type\":\"string\"},\"properties\":{\"$ref\":\"#/definitions/properties\"}},\"type\":\"object\",\"definitions\":{\"properties\":{\"properties\":{\"scientificNotation\":{\"$ref\":\"#/definitions/properties.scientificNotation\"},\"preciseFloat\":{\"$ref\":\"#/definitions/properties.preciseFloat\"},\"infiniteValue\":{\"$ref\":\"#/definitions/properties.infiniteValue\"},\"extremeInteger\":{\"$ref\":\"#/definitions/properties.extremeInteger\"},\"zeroVariants\":{\"$ref\":\"#/definitions/properties.zeroVariants\"}},\"type\":\"object\"},\"properties.scientificNotation\":{\"properties\":{\"type\":{\"type\":\"string\"},\"minimum\":{\"type\":\"number\"},\"maximum\":{\"type\":\"number\"},\"multipleOf\":{\"type\":\"number\"}},\"type\":\"object\"},\"properties.preciseFloat\":{\"properties\":{\"type\":{\"type\":\"string\"},\"minimum\":{\"type\":\"number\"}},\"type\":\"object\"},\"properties.infiniteValue\":{\"properties\":{\"enum\":{\"items\":{\"type\":\"string\"},\"type\":\"array\"}},\"type\":\"object\"},\"properties.extremeInteger\":{\"properties\":{\"type\":{\"type\":\"string\"},\"minimum\":{\"type\":\"integer\"},\"maximum\":{\"type\":\"integer\"}},\"type\":\"object\"},\"properties.zeroVariants\":{\"properties\":{\"enum\":{\"items\":{\"type\":[\"number\",\"string\"]},\"type\":\"array\"}},\"type\":\"object\"}}}\n",
     "stderr": "",
-    "error": null
+    "error": null,
+    "execution_time_seconds": 0.784,
+    "timed_out": false,
+    "timeout_seconds": 30,
+    "resource_stats": {
+      "avg_cpu_percent": 9.9875,
+      "max_cpu_percent": 19.9,
+      "avg_memory_mb": 17.296875,
+      "peak_memory_mb": 20.375,
+      "samples": 8
+    }
   }
 }

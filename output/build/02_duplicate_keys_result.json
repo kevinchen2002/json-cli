@@ -1,11 +1,21 @@
 {
   "test_file": "test/02_duplicate_keys.json",
-  "timestamp": "20260408_114342",
+  "timestamp": "20260408_121854",
   "result": {
     "command": "php bin/json-cli build-schema test/02_duplicate_keys.json",
     "returncode": 0,
     "stdout": "{\"properties\":{\"type\":{\"type\":\"string\"},\"properties\":{\"$ref\":\"#/definitions/properties\"}},\"type\":\"object\",\"definitions\":{\"properties\":{\"properties\":{\"name\":{\"$ref\":\"#/definitions/properties.name\"}},\"type\":\"object\"},\"properties.name\":{\"properties\":{\"type\":{\"type\":\"string\"}},\"type\":\"object\"}}}\n",
     "stderr": "",
-    "error": null
+    "error": null,
+    "execution_time_seconds": 0.754,
+    "timed_out": false,
+    "timeout_seconds": 30,
+    "resource_stats": {
+      "avg_cpu_percent": 9.9875,
+      "max_cpu_percent": 19.9,
+      "avg_memory_mb": 17.484375,
+      "peak_memory_mb": 20.625,
+      "samples": 8
+    }
   }
 }

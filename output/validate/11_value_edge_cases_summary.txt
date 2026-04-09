@@ -1,7 +1,15 @@
 Test: test/11_value_edge_cases.json
 Command: php bin/json-cli validate-schema test/11_value_edge_cases.json
 Return Code: 1
-Timestamp: 20260408_114316
+Execution Time: 0.756s
+
+--- RESOURCE USAGE ---
+Peak Memory: 20.2 MB
+Avg Memory: 17.2 MB
+Max CPU: 19.9%
+Avg CPU: 8.7%
+Samples: 8
+Timestamp: 20260408_121835
 
 --- STDOUT ---
 Data is invalid

@@ -1,11 +1,21 @@
 {
   "test_file": "test/05_escape_injection.json",
-  "timestamp": "20260408_114312",
+  "timestamp": "20260408_121831",
   "result": {
     "command": "php bin/json-cli validate-schema test/05_escape_injection.json",
     "returncode": 1,
     "stdout": "Data is invalid\nInvalid regex: ^[a-zA-Z\"\n\\]+$ at #->properties:properties->additionalProperties:name\"\n->properties:pattern\n",
     "stderr": "",
-    "error": null
+    "error": null,
+    "execution_time_seconds": 0.754,
+    "timed_out": false,
+    "timeout_seconds": 30,
+    "resource_stats": {
+      "avg_cpu_percent": 9.975,
+      "max_cpu_percent": 19.9,
+      "avg_memory_mb": 17.515625,
+      "peak_memory_mb": 20.625,
+      "samples": 8
+    }
   }
 }

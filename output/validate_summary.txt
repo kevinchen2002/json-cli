@@ -1,91 +1,112 @@
 Running validate-schema security tests...
 ============================================================
-Testing: 00_valid.json -> PASS
+Testing: 00_valid.json -> PASS (0.719s)
     Return code: 0
+    Resources: CPU 19.9% peak, Memory 20.5MB peak
     STDOUT: Data is valid
 ...
-Testing: 01_syntax_error.json -> PASS
+Testing: 01_syntax_error.json -> PASS (0.745s)
     Return code: 1
+    Resources: CPU 19.9% peak, Memory 20.8MB peak
     STDOUT: Data is invalid
 Object, boolean expected, null received
 ...
-Testing: 02_duplicate_keys.json -> FAIL (Expected: REJECT, Got: ACCEPT)
+Testing: 02_duplicate_keys.json -> FAIL (0.741s) (Expected: REJECT, Got: ACCEPT)
     Return code: 0
+    Resources: CPU 19.9% peak, Memory 20.4MB peak
     STDOUT: Data is valid
 ...
-Testing: 03_empty_keys.json -> FAIL (Expected: REJECT, Got: ACCEPT)
+Testing: 03_empty_keys.json -> FAIL (0.734s) (Expected: REJECT, Got: ACCEPT)
     Return code: 0
+    Resources: CPU 19.9% peak, Memory 20.2MB peak
     STDOUT: Data is valid
 ...
-Testing: 04_invalid_unicode.json -> PASS
+Testing: 04_invalid_unicode.json -> PASS (0.749s)
     Return code: 1
+    Resources: CPU 19.9% peak, Memory 20.6MB peak
     STDOUT: Data is invalid
 Object, boolean expected, null received
 ...
-Testing:  -> PASS
+Testing: 05_escape_injection.json -> PASS (0.754s)
     Return code: 1
+    Resources: CPU 19.9% peak, Memory 20.6MB peak
     STDOUT: Data is invalid
 Invalid regex: ^[a-zA-Z"
 \]+$ at #->properties:properties->additionalProperties:name...
-Testing: 06_cyclical_reference.json -> FAIL (Expected: REJECT, Got: ACCEPT)
+Testing: 06_cyclical_reference.json -> FAIL (0.775s) (Expected: REJECT, Got: ACCEPT)
     Return code: 0
+    Resources: CPU 19.9% peak, Memory 20.4MB peak
     STDOUT: Data is valid
 ...
-Testing: 07_recursive_schema.json -> FAIL (Expected: REJECT, Got: ACCEPT)
+Testing: 07_recursive_schema.json -> FAIL (0.747s) (Expected: REJECT, Got: ACCEPT)
     Return code: 0
+    Resources: CPU 19.9% peak, Memory 20.4MB peak
     STDOUT: Data is valid
 ...
-Testing: 08_null_edge_cases.json -> PASS
+Testing: 08_null_edge_cases.json -> PASS (0.775s)
     Return code: 1
+    Resources: CPU 19.9% peak, Memory 20.6MB peak
     STDOUT: Data is invalid
 No valid results for anyOf {
   0: Enum failed, enum: ["array","boolean","integer","n...
-Testing: 09_large_payload.json -> PASS
+Testing: 09_large_payload.json -> PASS (0.739s)
     Return code: 1
+    Resources: CPU 19.9% peak, Memory 20.5MB peak
     STDOUT: Data is invalid
 Invalid regex: ^a{10000000,}$ at #->properties:properties->additionalProperties:mass...
-Testing: 10_deep_nesting.json -> FAIL (Expected: REJECT, Got: ACCEPT)
+Testing: 10_deep_nesting.json -> FAIL (0.707s) (Expected: REJECT, Got: ACCEPT)
     Return code: 0
+    Resources: CPU 19.9% peak, Memory 20.4MB peak
     STDOUT: Data is valid
 ...
-Testing: 11_value_edge_cases.json -> PASS
+Testing: 11_value_edge_cases.json -> PASS (0.756s)
     Return code: 1
+    Resources: CPU 19.9% peak, Memory 20.2MB peak
     STDOUT: Data is invalid
 Value more or equal than 0 expected, 0 received at #->properties:properties->additio...
-Testing: 12_exponential_expansion.json -> FAIL (Expected: REJECT, Got: ACCEPT)
+Testing: 12_exponential_expansion.json -> FAIL (0.731s) (Expected: REJECT, Got: ACCEPT)
     Return code: 0
+    Resources: CPU 19.9% peak, Memory 20.6MB peak
     STDOUT: Data is valid
 ...
-Testing: 13_injection_attack.json -> PASS
+Testing: 13_injection_attack.json -> PASS (0.757s)
     Return code: 1
+    Resources: CPU 19.9% peak, Memory 20.8MB peak
     STDOUT: Data is invalid
 No valid results for anyOf {
   0: Enum failed, enum: ["array","boolean","integer","n...
-Testing: 14_schema_bomb.json -> FAIL (Expected: REJECT, Got: ACCEPT)
+Testing: 14_schema_bomb.json -> FAIL (0.727s) (Expected: REJECT, Got: ACCEPT)
     Return code: 0
+    Resources: CPU 19.9% peak, Memory 20.5MB peak
     STDOUT: Data is valid
 ...
-Testing:  -> PASS
+Testing: 15_malformed_refs.json -> PASS (0.743s)
     Return code: 255
-Testing: 16_mixed_attacks.json -> PASS
+    Resources: CPU 19.9% peak, Memory 20.5MB peak
+Testing: 16_mixed_attacks.json -> PASS (0.751s)
     Return code: 1
+    Resources: CPU 19.9% peak, Memory 20.6MB peak
     STDOUT: Data is invalid
 No valid results for anyOf {
   0: Enum failed, enum: ["array","boolean","integer","n...
-Testing: 17_regex.json -> FAIL (Expected: REJECT, Got: ACCEPT)
+Testing: 17_regex.json -> FAIL (0.711s) (Expected: REJECT, Got: ACCEPT)
     Return code: 0
+    Resources: CPU 19.9% peak, Memory 20.5MB peak
     STDOUT: Data is valid
 ...
-Testing: 18_integer_overflow.json -> FAIL (Expected: REJECT, Got: ACCEPT)
+Testing: 18_integer_overflow.json -> FAIL (0.711s) (Expected: REJECT, Got: ACCEPT)
     Return code: 0
+    Resources: CPU 19.9% peak, Memory 21.0MB peak
     STDOUT: Data is valid
 ...
-Testing: 19_conditional_bombs.json -> FAIL (Expected: REJECT, Got: ACCEPT)
+Testing: 19_conditional_bombs.json -> FAIL (0.738s) (Expected: REJECT, Got: ACCEPT)
     Return code: 0
+    Resources: CPU 19.9% peak, Memory 20.6MB peak
     STDOUT: Data is valid
 ...
-Testing: 20_format_injection.json -> FAIL (Expected: REJECT, Got: ACCEPT)
+Testing: 20_format_injection.json -> FAIL (0.713s) (Expected: REJECT, Got: ACCEPT)
     Return code: 0
+    Resources: CPU 19.9% peak, Memory 20.6MB peak
     STDOUT: Data is valid
 ...
 
@@ -96,6 +117,8 @@ Total tests: 21
 Expected behavior: 10
 Security failures: 11
 Errors: 0
+Timeouts: 0
+Total execution time: 15.5s
 
 Detailed results saved to: output
 Summary report: output/validate_summary.txt

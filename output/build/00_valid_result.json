@@ -1,11 +1,21 @@
 {
   "test_file": "test/00_valid.json",
-  "timestamp": "20260408_114341",
+  "timestamp": "20260408_121853",
   "result": {
     "command": "php bin/json-cli build-schema test/00_valid.json",
     "returncode": 0,
     "stdout": "{\"properties\":{\"type\":{\"type\":\"string\"},\"properties\":{\"$ref\":\"#/definitions/properties\"},\"required\":{\"items\":{\"type\":\"string\"},\"type\":\"array\"},\"additionalProperties\":{\"type\":\"boolean\"}},\"type\":\"object\",\"definitions\":{\"properties\":{\"properties\":{\"name\":{\"$ref\":\"#/definitions/properties.name\"},\"age\":{\"$ref\":\"#/definitions/properties.age\"},\"email\":{\"$ref\":\"#/definitions/properties.email\"}},\"type\":\"object\"},\"properties.name\":{\"properties\":{\"type\":{\"type\":\"string\"},\"minLength\":{\"type\":\"integer\"}},\"type\":\"object\"},\"properties.age\":{\"properties\":{\"type\":{\"type\":\"string\"},\"minimum\":{\"type\":\"integer\"}},\"type\":\"object\"},\"properties.email\":{\"properties\":{\"type\":{\"type\":\"string\"},\"format\":{\"type\":\"string\"}},\"type\":\"object\"}}}\n",
     "stderr": "",
-    "error": null
+    "error": null,
+    "execution_time_seconds": 0.737,
+    "timed_out": false,
+    "timeout_seconds": 30,
+    "resource_stats": {
+      "avg_cpu_percent": 9.9875,
+      "max_cpu_percent": 19.9,
+      "avg_memory_mb": 17.359375,
+      "peak_memory_mb": 20.25,
+      "samples": 8
+    }
   }
 }

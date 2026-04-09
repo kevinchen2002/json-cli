@@ -1,7 +1,15 @@
 Test: test/06_cyclical_reference.json
 Command: php bin/json-cli build-schema test/06_cyclical_reference.json
 Return Code: 0
-Timestamp: 20260408_114345
+Execution Time: 0.73s
+
+--- RESOURCE USAGE ---
+Peak Memory: 20.4 MB
+Avg Memory: 17.2 MB
+Max CPU: 19.9%
+Avg CPU: 10.0%
+Samples: 8
+Timestamp: 20260408_121857
 
 --- STDOUT ---
 {"properties":{"type":{"type":"string"},"definitions":{"$ref":"#/definitions/definitions"},"$ref":{"type":"string"}},"type":"object","definitions":{"definitions":{"properties":{"A":{"$ref":"#/definitions/definitions.A"},"B":{"$ref":"#/definitions/definitions.B"}},"type":"object"},"definitions.A":{"properties":{"$ref":{"type":"string"}},"type":"object"},"definitions.B":{"properties":{"$ref":{"type":"string"}},"type":"object"}}}

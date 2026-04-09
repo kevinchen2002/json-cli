@@ -1,7 +1,15 @@
 Test: test/20_format_injection.json
 Command: php bin/json-cli validate-schema test/20_format_injection.json
 Return Code: 0
-Timestamp: 20260408_114324
+Execution Time: 0.713s
+
+--- RESOURCE USAGE ---
+Peak Memory: 20.6 MB
+Avg Memory: 17.5 MB
+Max CPU: 19.9%
+Avg CPU: 10.0%
+Samples: 8
+Timestamp: 20260408_121842
 
 --- STDOUT ---
 Data is valid

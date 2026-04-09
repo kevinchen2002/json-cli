@@ -1,7 +1,15 @@
 Test: test/05_escape_injection.json
 Command: php bin/json-cli validate-schema test/05_escape_injection.json
 Return Code: 1
-Timestamp: 20260408_114312
+Execution Time: 0.754s
+
+--- RESOURCE USAGE ---
+Peak Memory: 20.6 MB
+Avg Memory: 17.5 MB
+Max CPU: 19.9%
+Avg CPU: 10.0%
+Samples: 8
+Timestamp: 20260408_121831
 
 --- STDOUT ---
 Data is invalid

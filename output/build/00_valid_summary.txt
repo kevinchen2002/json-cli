@@ -1,7 +1,15 @@
 Test: test/00_valid.json
 Command: php bin/json-cli build-schema test/00_valid.json
 Return Code: 0
-Timestamp: 20260408_114341
+Execution Time: 0.737s
+
+--- RESOURCE USAGE ---
+Peak Memory: 20.2 MB
+Avg Memory: 17.4 MB
+Max CPU: 19.9%
+Avg CPU: 10.0%
+Samples: 8
+Timestamp: 20260408_121853
 
 --- STDOUT ---
 {"properties":{"type":{"type":"string"},"properties":{"$ref":"#/definitions/properties"},"required":{"items":{"type":"string"},"type":"array"},"additionalProperties":{"type":"boolean"}},"type":"object","definitions":{"properties":{"properties":{"name":{"$ref":"#/definitions/properties.name"},"age":{"$ref":"#/definitions/properties.age"},"email":{"$ref":"#/definitions/properties.email"}},"type":"object"},"properties.name":{"properties":{"type":{"type":"string"},"minLength":{"type":"integer"}},"type":"object"},"properties.age":{"properties":{"type":{"type":"string"},"minimum":{"type":"integer"}},"type":"object"},"properties.email":{"properties":{"type":{"type":"string"},"format":{"type":"string"}},"type":"object"}}}

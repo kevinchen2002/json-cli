@@ -17,7 +17,7 @@ This directory contains comprehensive security test cases designed to detect vul
 - `05_escape_injection.json` - Tests escape sequence handling and XSS injection
 - `13_injection_attack.json` - Prototype pollution and code injection vectors
 - `15_malformed_refs.json` - File system traversal, remote URLs, JavaScript URIs
-- `20_format_injection.json` - Format string injection, Log4j, template injection
+- `20_format_injection.json` - Format string injection attacks
 
 ### Denial of Service (DoS) Attacks
 - `06_cyclical_reference.json` - Simple reference loops that could cause infinite recursion
@@ -41,7 +41,7 @@ This directory contains comprehensive security test cases designed to detect vul
 
 ### 🔴 High Risk (Remote Code Execution, File Access)
 - File traversal attacks (`15_malformed_refs.json`)
-- Code injection via formats (`20_format_injection.json`)
+- Format string vulnerabilities (`20_format_injection.json`)
 - Prototype pollution (`13_injection_attack.json`)
 
 ### 🟡 Medium Risk (Denial of Service)
@@ -52,7 +52,7 @@ This directory contains comprehensive security test cases designed to detect vul
 
 ### 🟢 Low Risk (Parser Issues)
 - Syntax confusion (`01_syntax_error.json`, `02_duplicate_keys.json`)
-- Unicode handling (`04_invalid_unicode.json`, `21_encoding_attacks.json`)
+- Unicode handling (`04_invalid_unicode.json`)
 - Type confusion (`08_null_edge_cases.json`)
 
 ## Expected Behavior

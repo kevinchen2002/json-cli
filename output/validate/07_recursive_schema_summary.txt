@@ -1,7 +1,15 @@
 Test: test/07_recursive_schema.json
 Command: php bin/json-cli validate-schema test/07_recursive_schema.json
 Return Code: 0
-Timestamp: 20260408_114313
+Execution Time: 0.747s
+
+--- RESOURCE USAGE ---
+Peak Memory: 20.4 MB
+Avg Memory: 17.4 MB
+Max CPU: 19.9%
+Avg CPU: 10.0%
+Samples: 8
+Timestamp: 20260408_121832
 
 --- STDOUT ---
 Data is valid

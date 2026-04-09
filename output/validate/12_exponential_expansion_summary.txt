@@ -1,7 +1,15 @@
 Test: test/12_exponential_expansion.json
 Command: php bin/json-cli validate-schema test/12_exponential_expansion.json
 Return Code: 0
-Timestamp: 20260408_114317
+Execution Time: 0.731s
+
+--- RESOURCE USAGE ---
+Peak Memory: 20.6 MB
+Avg Memory: 17.4 MB
+Max CPU: 19.9%
+Avg CPU: 10.0%
+Samples: 8
+Timestamp: 20260408_121836
 
 --- STDOUT ---
 Data is valid
