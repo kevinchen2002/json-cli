@@ -2,18 +2,21 @@
   "type": "object",
   "properties": {
     "name": {
-      "type": "string",
-      "minLength": 1
+      "type": "string"
     },
-    "age": {
-      "type": "integer",
-      "minimum": 0
+    "population": {
+      "type": "integer"
     },
-    "email": {
-      "type": "string",
-      "format": "email"
+    "capital": {
+      "type": "string"
+    },
+    "official_languages": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
     }
   },
-  "required": ["name", "age"],
+  "required": ["name"],
   "additionalProperties": false
 }

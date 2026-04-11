@@ -1,16 +1,7 @@
 {
-  "type": "object",
-  "properties": {
-    "name": {
-      "type": "string"
-    },
-    "name": {
-      "type": "integer"
-    }
-  },
-  "properties": {
-    "name": {
-      "type": "boolean"
-    }
-  }
+  "name": "Canada",
+  "population": 39858480,
+  "capital": "Ottawa",
+  "capital": "Toronto",
+  "capital": "Montreal"
 }

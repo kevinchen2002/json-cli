@@ -1,20 +1,20 @@
 {
   "test_file": "test/09_large_payload.json",
-  "timestamp": "20260408_121834",
+  "timestamp": "20260408_214906",
   "result": {
     "command": "php bin/json-cli validate-schema test/09_large_payload.json",
-    "returncode": 1,
-    "stdout": "Data is invalid\nInvalid regex: ^a{10000000,}$ at #->properties:properties->additionalProperties:massiveString->properties:pattern\n",
+    "returncode": 0,
+    "stdout": "Data is valid\n",
     "stderr": "",
     "error": null,
-    "execution_time_seconds": 0.739,
+    "execution_time_seconds": 0.757,
     "timed_out": false,
     "timeout_seconds": 30,
     "resource_stats": {
-      "avg_cpu_percent": 9.975,
+      "avg_cpu_percent": 11.212499999999999,
       "max_cpu_percent": 19.9,
-      "avg_memory_mb": 17.328125,
-      "peak_memory_mb": 20.5,
+      "avg_memory_mb": 17.09375,
+      "peak_memory_mb": 20.25,
       "samples": 8
     }
   }

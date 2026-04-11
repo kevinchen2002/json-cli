@@ -1,20 +1,20 @@
 {
   "test_file": "test/18_integer_overflow.json",
-  "timestamp": "20260408_121841",
+  "timestamp": "20260408_214913",
   "result": {
     "command": "php bin/json-cli validate-schema test/18_integer_overflow.json",
     "returncode": 0,
     "stdout": "Data is valid\n",
     "stderr": "",
     "error": null,
-    "execution_time_seconds": 0.711,
+    "execution_time_seconds": 0.737,
     "timed_out": false,
     "timeout_seconds": 30,
     "resource_stats": {
       "avg_cpu_percent": 9.975,
       "max_cpu_percent": 19.9,
-      "avg_memory_mb": 17.75,
-      "peak_memory_mb": 21.0,
+      "avg_memory_mb": 17.375,
+      "peak_memory_mb": 20.375,
       "samples": 8
     }
   }

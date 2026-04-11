@@ -1,15 +1,15 @@
 Test: test/16_mixed_attacks.json
 Command: php bin/json-cli build-schema test/16_mixed_attacks.json
 Return Code: 0
-Execution Time: 0.744s
+Execution Time: 0.739s
 
 --- RESOURCE USAGE ---
-Peak Memory: 20.9 MB
-Avg Memory: 17.8 MB
+Peak Memory: 20.4 MB
+Avg Memory: 17.3 MB
 Max CPU: 19.9%
 Avg CPU: 10.0%
 Samples: 8
-Timestamp: 20260408_121905
+Timestamp: 20260411_163226
 
 --- STDOUT ---
 {"properties":{"__proto__":{"$ref":"#/definitions/__proto__"},"type":{"type":"null"},"":{"type":"string"},"definitions":{"$ref":"#/definitions/definitions"},"patternProperties":{"$ref":"#/definitions/patternProperties"},"properties":{"$ref":"#/definitions/properties"}},"type":"object","definitions":{"__proto__":{"properties":{"type":{"type":"string"},"properties":{"$ref":"#/definitions/__proto__.properties"}},"type":"object"},"__proto__.properties":{"properties":{"level1":{"$ref":"#/definitions/__proto__.properties.level1"}},"type":"object"},"__proto__.properties.level1":{"properties":{"type":{"type":"string"},"properties":{"$ref":"#/definitions/__proto__.properties.level1.properties"}},"type":"object"},"__proto__.properties.level1.properties":{"properties":{"level2":{"$ref":"#/definitions/__proto__.properties.level1.properties.level2"}},"type":"object"},"__proto__.properties.level1.properties.level2":{"properties":{"allOf":{"items":{"$ref":"#/definitions/__proto__.properties.level1.properties.level2.allOf.element"},"type":"array"}},"type":"object"},"__proto__.properties.level1.properties.level2.allOf.element":{"properties":{"$ref":{"type":"string"}},"type":"object"},"definitions":{"properties":{"bomb1":{"$ref":"#/definitions/definitions.bomb1"},"bomb2":{"$ref":"#/definitions/definitions.bomb2"}},"type":"object"},"definitions.bomb1":{"properties":{"type":{"type":"string"},"items":{"$ref":"#/definitions/definitions.bomb1.items"},"minItems":{"type":"integer"}},"type":"object"},"definitions.bomb1.items":{"properties":{"$ref":{"type":"string"}},"type":"object"},"definitions.bomb2":{"properties":{"allOf":{"items":{"$ref":"#/definitions/definitions.bomb2.allOf.element"},"type":"array"}},"type":"object"},"definitions.bomb2.allOf.element":{"properties":{"$ref":{"type":"string"},"type":{"type":"string"},"minLength":{"type":"integer"}},"type":"object"},"patternProperties":{"properties":{".*<script.*":{"$ref":"#/definitions/patternProperties..*<script.*"},".*eval.*":{"$ref":"#/definitions/patternProperties..*eval.*"}},"type":"object"},"patternProperties..*<script.*":{"properties":{"type":{"type":"string"}},"type":"object"},"patternProperties..*eval.*":{"properties":{"$ref":{"type":"string"}},"type":"object"},"properties":{"properties":{"field𐀀":{"$ref":"#/definitions/properties.field𐀀"}},"type":"object"},"properties.field𐀀":{"properties":{"type":{"type":"string"},"minimum":{"type":"number"}},"type":"object"}}}

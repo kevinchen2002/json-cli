@@ -1,20 +1,20 @@
 {
   "test_file": "test/06_cyclical_reference.json",
-  "timestamp": "20260408_121857",
+  "timestamp": "20260411_163218",
   "result": {
     "command": "php bin/json-cli build-schema test/06_cyclical_reference.json",
     "returncode": 0,
-    "stdout": "{\"properties\":{\"type\":{\"type\":\"string\"},\"definitions\":{\"$ref\":\"#/definitions/definitions\"},\"$ref\":{\"type\":\"string\"}},\"type\":\"object\",\"definitions\":{\"definitions\":{\"properties\":{\"A\":{\"$ref\":\"#/definitions/definitions.A\"},\"B\":{\"$ref\":\"#/definitions/definitions.B\"}},\"type\":\"object\"},\"definitions.A\":{\"properties\":{\"$ref\":{\"type\":\"string\"}},\"type\":\"object\"},\"definitions.B\":{\"properties\":{\"$ref\":{\"type\":\"string\"}},\"type\":\"object\"}}}\n",
+    "stdout": "{\"properties\":{\"type\":{\"type\":\"string\"},\"definitions\":{\"$ref\":\"#/definitions/definitions\"},\"$ref\":{\"type\":\"string\"}},\"type\":\"object\",\"definitions\":{\"definitions\":{\"properties\":{\"Country\":{\"$ref\":\"#/definitions/definitions.Country\"},\"Neighbor\":{\"$ref\":\"#/definitions/definitions.Neighbor\"}},\"type\":\"object\"},\"definitions.Country\":{\"properties\":{\"$ref\":{\"type\":\"string\"}},\"type\":\"object\"},\"definitions.Neighbor\":{\"properties\":{\"$ref\":{\"type\":\"string\"}},\"type\":\"object\"}}}\n",
     "stderr": "",
     "error": null,
-    "execution_time_seconds": 0.73,
+    "execution_time_seconds": 0.736,
     "timed_out": false,
     "timeout_seconds": 30,
     "resource_stats": {
-      "avg_cpu_percent": 9.9875,
+      "avg_cpu_percent": 8.7375,
       "max_cpu_percent": 19.9,
-      "avg_memory_mb": 17.25,
-      "peak_memory_mb": 20.375,
+      "avg_memory_mb": 17.375,
+      "peak_memory_mb": 20.5,
       "samples": 8
     }
   }

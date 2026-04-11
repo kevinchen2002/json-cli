@@ -1,15 +1,15 @@
 Test: test/13_injection_attack.json
 Command: php bin/json-cli validate-schema test/13_injection_attack.json
 Return Code: 1
-Execution Time: 0.757s
+Execution Time: 0.8s
 
 --- RESOURCE USAGE ---
-Peak Memory: 20.8 MB
-Avg Memory: 17.6 MB
+Peak Memory: 20.5 MB
+Avg Memory: 17.5 MB
 Max CPU: 19.9%
 Avg CPU: 10.0%
 Samples: 8
-Timestamp: 20260408_121837
+Timestamp: 20260408_214909
 
 --- STDOUT ---
 Data is invalid

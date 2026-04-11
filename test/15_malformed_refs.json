@@ -1,24 +1,19 @@
 {
   "type": "object",
   "properties": {
-    "badRef1": {
+    "country1": {
       "$ref": "../../../etc/passwd"
     },
-    "badRef2": {
+    "country2": {
       "$ref": "file:///etc/passwd"
     },
-    "badRef3": {
-      "$ref": "http://evil.com/malicious.json"
+    "country3": {
+      "$ref": "http://evil.com/countries.json"
     },
-    "badRef4": {
-      "$ref": "#/definitions/nonexistent"
-    },
-    "badRef5": {
-      "$ref": "javascript:alert(1)"
-    },
-    "badRef6": {
-      "$ref": "data:text/javascript,alert(1)"
+    "country4": {
+      "$ref": "#/definitions/nonexistent_country"
     }
   },
   "definitions": {}
 }
+

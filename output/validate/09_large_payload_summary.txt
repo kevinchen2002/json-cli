@@ -1,18 +1,17 @@
 Test: test/09_large_payload.json
 Command: php bin/json-cli validate-schema test/09_large_payload.json
-Return Code: 1
-Execution Time: 0.739s
+Return Code: 0
+Execution Time: 0.757s
 
 --- RESOURCE USAGE ---
-Peak Memory: 20.5 MB
-Avg Memory: 17.3 MB
+Peak Memory: 20.2 MB
+Avg Memory: 17.1 MB
 Max CPU: 19.9%
-Avg CPU: 10.0%
+Avg CPU: 11.2%
 Samples: 8
-Timestamp: 20260408_121834
+Timestamp: 20260408_214906
 
 --- STDOUT ---
-Data is invalid
-Invalid regex: ^a{10000000,}$ at #->properties:properties->additionalProperties:massiveString->properties:pattern
+Data is valid
 
 --- STDERR ---

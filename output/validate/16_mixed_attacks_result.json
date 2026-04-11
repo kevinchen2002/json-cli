@@ -1,20 +1,20 @@
 {
   "test_file": "test/16_mixed_attacks.json",
-  "timestamp": "20260408_121839",
+  "timestamp": "20260408_214911",
   "result": {
     "command": "php bin/json-cli validate-schema test/16_mixed_attacks.json",
     "returncode": 1,
     "stdout": "Data is invalid\nNo valid results for anyOf {\n  0: Enum failed, enum: [\"array\",\"boolean\",\"integer\",\"null\",\"number\",\"object\",\"string\"], data: null at #->properties:type->anyOf[0]\n  1: Array expected, null received at #->properties:type->anyOf[1]\n} at #->properties:type\n",
     "stderr": "",
     "error": null,
-    "execution_time_seconds": 0.751,
+    "execution_time_seconds": 0.776,
     "timed_out": false,
     "timeout_seconds": 30,
     "resource_stats": {
       "avg_cpu_percent": 9.975,
       "max_cpu_percent": 19.9,
-      "avg_memory_mb": 17.515625,
-      "peak_memory_mb": 20.625,
+      "avg_memory_mb": 17.390625,
+      "peak_memory_mb": 20.5,
       "samples": 8
     }
   }

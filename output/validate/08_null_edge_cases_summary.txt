@@ -1,21 +1,17 @@
 Test: test/08_null_edge_cases.json
 Command: php bin/json-cli validate-schema test/08_null_edge_cases.json
-Return Code: 1
-Execution Time: 0.775s
+Return Code: 0
+Execution Time: 0.922s
 
 --- RESOURCE USAGE ---
-Peak Memory: 20.6 MB
-Avg Memory: 17.6 MB
-Max CPU: 19.9%
-Avg CPU: 10.0%
-Samples: 8
-Timestamp: 20260408_121833
+Peak Memory: 20.5 MB
+Avg Memory: 17.9 MB
+Max CPU: 29.9%
+Avg CPU: 11.9%
+Samples: 10
+Timestamp: 20260408_214905
 
 --- STDOUT ---
-Data is invalid
-No valid results for anyOf {
-  0: Enum failed, enum: ["array","boolean","integer","null","number","object","string"], data: null at #->properties:type->anyOf[0]
-  1: Array expected, null received at #->properties:type->anyOf[1]
-} at #->properties:type
+Data is valid
 
 --- STDERR ---

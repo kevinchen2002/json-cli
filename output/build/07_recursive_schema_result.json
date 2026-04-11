@@ -1,20 +1,20 @@
 {
   "test_file": "test/07_recursive_schema.json",
-  "timestamp": "20260408_121858",
+  "timestamp": "20260411_163219",
   "result": {
     "command": "php bin/json-cli build-schema test/07_recursive_schema.json",
     "returncode": 0,
-    "stdout": "{\"properties\":{\"type\":{\"type\":\"string\"},\"properties\":{\"$ref\":\"#/definitions/properties\"}},\"type\":\"object\",\"definitions\":{\"properties\":{\"properties\":{\"name\":{\"$ref\":\"#/definitions/properties.name\"},\"child\":{\"$ref\":\"#/definitions/properties.child\"},\"children\":{\"$ref\":\"#/definitions/properties.children\"}},\"type\":\"object\"},\"properties.name\":{\"properties\":{\"type\":{\"type\":\"string\"}},\"type\":\"object\"},\"properties.child\":{\"properties\":{\"$ref\":{\"type\":\"string\"}},\"type\":\"object\"},\"properties.children\":{\"properties\":{\"type\":{\"type\":\"string\"},\"items\":{\"$ref\":\"#/definitions/properties.children.items\"}},\"type\":\"object\"},\"properties.children.items\":{\"properties\":{\"$ref\":{\"type\":\"string\"}},\"type\":\"object\"}}}\n",
+    "stdout": "{\"properties\":{\"type\":{\"type\":\"string\"},\"properties\":{\"$ref\":\"#/definitions/properties\"}},\"type\":\"object\",\"definitions\":{\"properties\":{\"properties\":{\"country\":{\"$ref\":\"#/definitions/properties.country\"},\"neighbor\":{\"$ref\":\"#/definitions/properties.neighbor\"}},\"type\":\"object\"},\"properties.country\":{\"properties\":{\"type\":{\"type\":\"string\"}},\"type\":\"object\"},\"properties.neighbor\":{\"properties\":{\"$ref\":{\"type\":\"string\"}},\"type\":\"object\"}}}\n",
     "stderr": "",
     "error": null,
-    "execution_time_seconds": 0.733,
+    "execution_time_seconds": 0.735,
     "timed_out": false,
     "timeout_seconds": 30,
     "resource_stats": {
-      "avg_cpu_percent": 9.9875,
+      "avg_cpu_percent": 9.975,
       "max_cpu_percent": 19.9,
-      "avg_memory_mb": 17.390625,
-      "peak_memory_mb": 20.625,
+      "avg_memory_mb": 17.5,
+      "peak_memory_mb": 20.5,
       "samples": 8
     }
   }

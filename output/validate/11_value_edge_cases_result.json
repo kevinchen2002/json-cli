@@ -1,20 +1,20 @@
 {
   "test_file": "test/11_value_edge_cases.json",
-  "timestamp": "20260408_121835",
+  "timestamp": "20260408_214907",
   "result": {
     "command": "php bin/json-cli validate-schema test/11_value_edge_cases.json",
-    "returncode": 1,
-    "stdout": "Data is invalid\nValue more or equal than 0 expected, 0 received at #->properties:properties->additionalProperties:scientificNotation->properties:multipleOf\n",
+    "returncode": 0,
+    "stdout": "Data is valid\n",
     "stderr": "",
     "error": null,
-    "execution_time_seconds": 0.756,
+    "execution_time_seconds": 0.723,
     "timed_out": false,
     "timeout_seconds": 30,
     "resource_stats": {
-      "avg_cpu_percent": 8.7375,
+      "avg_cpu_percent": 9.9875,
       "max_cpu_percent": 19.9,
-      "avg_memory_mb": 17.203125,
-      "peak_memory_mb": 20.25,
+      "avg_memory_mb": 17.3125,
+      "peak_memory_mb": 20.375,
       "samples": 8
     }
   }

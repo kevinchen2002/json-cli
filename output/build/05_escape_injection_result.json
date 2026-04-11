@@ -1,20 +1,20 @@
 {
   "test_file": "test/05_escape_injection.json",
-  "timestamp": "20260408_121856",
+  "timestamp": "20260411_163218",
   "result": {
     "command": "php bin/json-cli build-schema test/05_escape_injection.json",
     "returncode": 0,
-    "stdout": "{\"properties\":{\"type\":{\"type\":\"string\"},\"properties\":{\"$ref\":\"#/definitions/properties\"}},\"type\":\"object\",\"definitions\":{\"properties\":{\"properties\":{\"name\\\"\\n\":{\"$ref\":\"#/definitions/properties.name\\\"\\n\"},\"script<script>alert(1)</script>\":{\"$ref\":\"#/definitions/properties.script<script>alert(1)<~01script>\"}},\"type\":\"object\"},\"properties.name\\\"\\n\":{\"properties\":{\"type\":{\"type\":\"string\"},\"pattern\":{\"type\":\"string\"}},\"type\":\"object\"},\"properties.script<script>alert(1)<~1script>\":{\"properties\":{\"type\":{\"type\":\"string\"}},\"type\":\"object\"}}}\n",
+    "stdout": "{\"properties\":{\"name\":{\"type\":\"string\"},\"dangerous_field\":{\"type\":\"string\"},\"population\":{\"type\":\"integer\"},\"capital\":{\"type\":\"string\"}},\"type\":\"object\"}\n",
     "stderr": "",
     "error": null,
-    "execution_time_seconds": 0.738,
+    "execution_time_seconds": 0.73,
     "timed_out": false,
     "timeout_seconds": 30,
     "resource_stats": {
       "avg_cpu_percent": 9.9875,
       "max_cpu_percent": 19.9,
-      "avg_memory_mb": 17.328125,
-      "peak_memory_mb": 20.5,
+      "avg_memory_mb": 17.203125,
+      "peak_memory_mb": 20.25,
       "samples": 8
     }
   }

@@ -1,17 +1,17 @@
 Test: test/20_format_injection.json
 Command: php bin/json-cli build-schema test/20_format_injection.json
 Return Code: 0
-Execution Time: 0.776s
+Execution Time: 0.765s
 
 --- RESOURCE USAGE ---
-Peak Memory: 20.2 MB
-Avg Memory: 17.3 MB
+Peak Memory: 20.4 MB
+Avg Memory: 17.4 MB
 Max CPU: 19.9%
 Avg CPU: 10.0%
 Samples: 8
-Timestamp: 20260408_121908
+Timestamp: 20260411_163229
 
 --- STDOUT ---
-{"properties":{"type":{"type":"string"},"properties":{"$ref":"#/definitions/properties"}},"type":"object","definitions":{"properties":{"properties":{"format_string":{"$ref":"#/definitions/properties.format_string"},"format_specifiers":{"$ref":"#/definitions/properties.format_specifiers"},"format_crash":{"$ref":"#/definitions/properties.format_crash"}},"type":"object"},"properties.format_string":{"properties":{"type":{"type":"string"},"format":{"type":"string"}},"type":"object"},"properties.format_specifiers":{"properties":{"type":{"type":"string"},"format":{"type":"string"}},"type":"object"},"properties.format_crash":{"properties":{"type":{"type":"string"},"format":{"type":"string"}},"type":"object"}}}
+{"properties":{"name":{"type":"string"},"format_problem":{"type":"string"},"population":{"type":"integer"},"capital":{"type":"string"}},"type":"object"}
 
 --- STDERR ---

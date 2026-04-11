@@ -1,15 +1,15 @@
 Test: test/03_empty_keys.json
 Command: php bin/json-cli validate-schema test/03_empty_keys.json
 Return Code: 0
-Execution Time: 0.734s
+Execution Time: 0.791s
 
 --- RESOURCE USAGE ---
-Peak Memory: 20.2 MB
-Avg Memory: 17.3 MB
+Peak Memory: 20.5 MB
+Avg Memory: 17.4 MB
 Max CPU: 19.9%
 Avg CPU: 10.0%
 Samples: 8
-Timestamp: 20260408_121829
+Timestamp: 20260408_214901
 
 --- STDOUT ---
 Data is valid

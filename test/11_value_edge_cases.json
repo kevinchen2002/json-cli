@@ -1,26 +1,7 @@
 {
-  "type": "object",
-  "properties": {
-    "scientificNotation": {
-      "type": "number",
-      "minimum": 1e308,
-      "maximum": 1.7976931348623157e308,
-      "multipleOf": 1e-324
-    },
-    "preciseFloat": {
-      "type": "number",
-      "minimum": 3.141592653589793238462643383279502884197169399375105820974944
-    },
-    "infiniteValue": {
-      "enum": ["Infinity", "-Infinity", "NaN"]
-    },
-    "extremeInteger": {
-      "type": "integer",
-      "minimum": -9007199254740991,
-      "maximum": 9007199254740991
-    },
-    "zeroVariants": {
-      "enum": [0, -0, 0.0, -0.0, "0", "-0"]
-    }
-  }
+  "name": "Canada",
+  "population": 1.7976931348623157e308,
+  "area": -0.0,
+  "gdp_per_capita": 3.141592653589793,
+  "special_values": ["Infinity", "-Infinity", "NaN"]
 }

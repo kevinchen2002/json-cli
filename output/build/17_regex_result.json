@@ -1,20 +1,20 @@
 {
   "test_file": "test/17_regex.json",
-  "timestamp": "20260408_121905",
+  "timestamp": "20260411_163227",
   "result": {
     "command": "php bin/json-cli build-schema test/17_regex.json",
     "returncode": 0,
-    "stdout": "{\"properties\":{\"type\":{\"type\":\"string\"},\"properties\":{\"$ref\":\"#/definitions/properties\"}},\"type\":\"object\",\"definitions\":{\"properties\":{\"properties\":{\"username\":{\"$ref\":\"#/definitions/properties.username\"},\"email\":{\"$ref\":\"#/definitions/properties.email\"},\"phone\":{\"$ref\":\"#/definitions/properties.phone\"},\"catastrophic\":{\"$ref\":\"#/definitions/properties.catastrophic\"}},\"type\":\"object\"},\"properties.username\":{\"properties\":{\"type\":{\"type\":\"string\"},\"pattern\":{\"type\":\"string\"}},\"type\":\"object\"},\"properties.email\":{\"properties\":{\"type\":{\"type\":\"string\"},\"pattern\":{\"type\":\"string\"}},\"type\":\"object\"},\"properties.phone\":{\"properties\":{\"type\":{\"type\":\"string\"},\"pattern\":{\"type\":\"string\"}},\"type\":\"object\"},\"properties.catastrophic\":{\"properties\":{\"type\":{\"type\":\"string\"},\"pattern\":{\"type\":\"string\"}},\"type\":\"object\"}}}\n",
+    "stdout": "{\"properties\":{\"type\":{\"type\":\"string\"},\"properties\":{\"$ref\":\"#/definitions/properties\"}},\"type\":\"object\",\"definitions\":{\"properties\":{\"properties\":{\"country_code\":{\"$ref\":\"#/definitions/properties.country_code\"},\"postal_code\":{\"$ref\":\"#/definitions/properties.postal_code\"},\"catastrophic_regex\":{\"$ref\":\"#/definitions/properties.catastrophic_regex\"}},\"type\":\"object\"},\"properties.country_code\":{\"properties\":{\"type\":{\"type\":\"string\"},\"pattern\":{\"type\":\"string\"}},\"type\":\"object\"},\"properties.postal_code\":{\"properties\":{\"type\":{\"type\":\"string\"},\"pattern\":{\"type\":\"string\"}},\"type\":\"object\"},\"properties.catastrophic_regex\":{\"properties\":{\"type\":{\"type\":\"string\"},\"pattern\":{\"type\":\"string\"}},\"type\":\"object\"}}}\n",
     "stderr": "",
     "error": null,
-    "execution_time_seconds": 0.76,
+    "execution_time_seconds": 0.747,
     "timed_out": false,
     "timeout_seconds": 30,
     "resource_stats": {
       "avg_cpu_percent": 9.975,
       "max_cpu_percent": 19.9,
-      "avg_memory_mb": 17.421875,
-      "peak_memory_mb": 20.5,
+      "avg_memory_mb": 17.265625,
+      "peak_memory_mb": 20.25,
       "samples": 8
     }
   }

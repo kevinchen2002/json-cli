@@ -1,20 +1,20 @@
 {
   "test_file": "test/12_exponential_expansion.json",
-  "timestamp": "20260408_121902",
+  "timestamp": "20260411_163223",
   "result": {
     "command": "php bin/json-cli build-schema test/12_exponential_expansion.json",
     "returncode": 0,
-    "stdout": "{\"properties\":{\"type\":{\"type\":\"string\"},\"definitions\":{\"$ref\":\"#/definitions/definitions\"},\"$ref\":{\"type\":\"string\"}},\"type\":\"object\",\"definitions\":{\"definitions\":{\"properties\":{\"expansion1\":{\"$ref\":\"#/definitions/definitions.expansion1\"},\"expansion2\":{\"$ref\":\"#/definitions/definitions.expansion2\"},\"expansion3\":{\"$ref\":\"#/definitions/definitions.expansion3\"},\"expansion4\":{\"$ref\":\"#/definitions/definitions.expansion4\"}},\"type\":\"object\"},\"definitions.expansion1\":{\"properties\":{\"allOf\":{\"items\":{\"$ref\":\"#/definitions/definitions.expansion1.allOf.element\"},\"type\":\"array\"}},\"type\":\"object\"},\"definitions.expansion1.allOf.element\":{\"properties\":{\"$ref\":{\"type\":\"string\"}},\"type\":\"object\"},\"definitions.expansion2\":{\"properties\":{\"allOf\":{\"items\":{\"$ref\":\"#/definitions/definitions.expansion2.allOf.element\"},\"type\":\"array\"}},\"type\":\"object\"},\"definitions.expansion2.allOf.element\":{\"properties\":{\"$ref\":{\"type\":\"string\"}},\"type\":\"object\"},\"definitions.expansion3\":{\"properties\":{\"allOf\":{\"items\":{\"$ref\":\"#/definitions/definitions.expansion3.allOf.element\"},\"type\":\"array\"}},\"type\":\"object\"},\"definitions.expansion3.allOf.element\":{\"properties\":{\"$ref\":{\"type\":\"string\"}},\"type\":\"object\"},\"definitions.expansion4\":{\"properties\":{\"type\":{\"type\":\"string\"},\"properties\":{\"$ref\":\"#/definitions/definitions.expansion4.properties\"}},\"type\":\"object\"},\"definitions.expansion4.properties\":{\"properties\":{\"field1\":{\"$ref\":\"#/definitions/definitions.expansion4.properties.field1\"},\"field2\":{\"$ref\":\"#/definitions/definitions.expansion4.properties.field2\"},\"field3\":{\"$ref\":\"#/definitions/definitions.expansion4.properties.field3\"},\"field4\":{\"$ref\":\"#/definitions/definitions.expansion4.properties.field4\"}},\"type\":\"object\"},\"definitions.expansion4.properties.field1\":{\"properties\":{\"type\":{\"type\":\"string\"}},\"type\":\"object\"},\"definitions.expansion4.properties.field2\":{\"properties\":{\"type\":{\"type\":\"string\"}},\"type\":\"object\"},\"definitions.expansion4.properties.field3\":{\"properties\":{\"type\":{\"type\":\"string\"}},\"type\":\"object\"},\"definitions.expansion4.properties.field4\":{\"properties\":{\"type\":{\"type\":\"string\"}},\"type\":\"object\"}}}\n",
+    "stdout": "{\"properties\":{\"type\":{\"type\":\"string\"},\"definitions\":{\"$ref\":\"#/definitions/definitions\"},\"$ref\":{\"type\":\"string\"}},\"type\":\"object\",\"definitions\":{\"definitions\":{\"properties\":{\"country1\":{\"$ref\":\"#/definitions/definitions.country1\"},\"country2\":{\"$ref\":\"#/definitions/definitions.country2\"},\"country3\":{\"$ref\":\"#/definitions/definitions.country3\"}},\"type\":\"object\"},\"definitions.country1\":{\"properties\":{\"allOf\":{\"items\":{\"$ref\":\"#/definitions/definitions.country1.allOf.element\"},\"type\":\"array\"}},\"type\":\"object\"},\"definitions.country1.allOf.element\":{\"properties\":{\"$ref\":{\"type\":\"string\"}},\"type\":\"object\"},\"definitions.country2\":{\"properties\":{\"allOf\":{\"items\":{\"$ref\":\"#/definitions/definitions.country2.allOf.element\"},\"type\":\"array\"}},\"type\":\"object\"},\"definitions.country2.allOf.element\":{\"properties\":{\"$ref\":{\"type\":\"string\"}},\"type\":\"object\"},\"definitions.country3\":{\"properties\":{\"type\":{\"type\":\"string\"}},\"type\":\"object\"}}}\n",
     "stderr": "",
     "error": null,
-    "execution_time_seconds": 0.753,
+    "execution_time_seconds": 0.742,
     "timed_out": false,
     "timeout_seconds": 30,
     "resource_stats": {
       "avg_cpu_percent": 9.975,
       "max_cpu_percent": 19.9,
-      "avg_memory_mb": 17.4375,
-      "peak_memory_mb": 20.5,
+      "avg_memory_mb": 17.28125,
+      "peak_memory_mb": 20.375,
       "samples": 8
     }
   }

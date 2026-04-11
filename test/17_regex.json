@@ -1,19 +1,15 @@
 {
   "type": "object",
   "properties": {
-    "username": {
+    "country_code": {
       "type": "string",
-      "pattern": "^(a+)+$"
+      "pattern": "^(C+)+A$"
     },
-    "email": {
-      "type": "string",
-      "pattern": "^([a-zA-Z0-9_\\.-]+)@([\\da-z\\.-]+)\\.([a-z\\.]{2,5})$"
+    "postal_code": {
+      "type": "string", 
+      "pattern": "^([A-Z0-9]{3}\\s[A-Z0-9]{3})$"
     },
-    "phone": {
-      "type": "string",
-      "pattern": "^(([0-9]{3})|([0-9]{3}-))*$"
-    },
-    "catastrophic": {
+    "catastrophic_regex": {
       "type": "string",
       "pattern": "^(a*)*$"
     }

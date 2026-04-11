@@ -1,17 +1,17 @@
 Test: test/07_recursive_schema.json
 Command: php bin/json-cli build-schema test/07_recursive_schema.json
 Return Code: 0
-Execution Time: 0.733s
+Execution Time: 0.735s
 
 --- RESOURCE USAGE ---
-Peak Memory: 20.6 MB
-Avg Memory: 17.4 MB
+Peak Memory: 20.5 MB
+Avg Memory: 17.5 MB
 Max CPU: 19.9%
 Avg CPU: 10.0%
 Samples: 8
-Timestamp: 20260408_121858
+Timestamp: 20260411_163219
 
 --- STDOUT ---
-{"properties":{"type":{"type":"string"},"properties":{"$ref":"#/definitions/properties"}},"type":"object","definitions":{"properties":{"properties":{"name":{"$ref":"#/definitions/properties.name"},"child":{"$ref":"#/definitions/properties.child"},"children":{"$ref":"#/definitions/properties.children"}},"type":"object"},"properties.name":{"properties":{"type":{"type":"string"}},"type":"object"},"properties.child":{"properties":{"$ref":{"type":"string"}},"type":"object"},"properties.children":{"properties":{"type":{"type":"string"},"items":{"$ref":"#/definitions/properties.children.items"}},"type":"object"},"properties.children.items":{"properties":{"$ref":{"type":"string"}},"type":"object"}}}
+{"properties":{"type":{"type":"string"},"properties":{"$ref":"#/definitions/properties"}},"type":"object","definitions":{"properties":{"properties":{"country":{"$ref":"#/definitions/properties.country"},"neighbor":{"$ref":"#/definitions/properties.neighbor"}},"type":"object"},"properties.country":{"properties":{"type":{"type":"string"}},"type":"object"},"properties.neighbor":{"properties":{"$ref":{"type":"string"}},"type":"object"}}}
 
 --- STDERR ---

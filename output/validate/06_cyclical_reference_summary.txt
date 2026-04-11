@@ -1,15 +1,15 @@
 Test: test/06_cyclical_reference.json
 Command: php bin/json-cli validate-schema test/06_cyclical_reference.json
 Return Code: 0
-Execution Time: 0.775s
+Execution Time: 0.819s
 
 --- RESOURCE USAGE ---
-Peak Memory: 20.4 MB
-Avg Memory: 17.4 MB
+Peak Memory: 20.8 MB
+Avg Memory: 17.9 MB
 Max CPU: 19.9%
 Avg CPU: 10.0%
-Samples: 8
-Timestamp: 20260408_121832
+Samples: 9
+Timestamp: 20260408_214904
 
 --- STDOUT ---
 Data is valid

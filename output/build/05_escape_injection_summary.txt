@@ -1,17 +1,17 @@
 Test: test/05_escape_injection.json
 Command: php bin/json-cli build-schema test/05_escape_injection.json
 Return Code: 0
-Execution Time: 0.738s
+Execution Time: 0.73s
 
 --- RESOURCE USAGE ---
-Peak Memory: 20.5 MB
-Avg Memory: 17.3 MB
+Peak Memory: 20.2 MB
+Avg Memory: 17.2 MB
 Max CPU: 19.9%
 Avg CPU: 10.0%
 Samples: 8
-Timestamp: 20260408_121856
+Timestamp: 20260411_163218
 
 --- STDOUT ---
-{"properties":{"type":{"type":"string"},"properties":{"$ref":"#/definitions/properties"}},"type":"object","definitions":{"properties":{"properties":{"name\"\n":{"$ref":"#/definitions/properties.name\"\n"},"script<script>alert(1)</script>":{"$ref":"#/definitions/properties.script<script>alert(1)<~01script>"}},"type":"object"},"properties.name\"\n":{"properties":{"type":{"type":"string"},"pattern":{"type":"string"}},"type":"object"},"properties.script<script>alert(1)<~1script>":{"properties":{"type":{"type":"string"}},"type":"object"}}}
+{"properties":{"name":{"type":"string"},"dangerous_field":{"type":"string"},"population":{"type":"integer"},"capital":{"type":"string"}},"type":"object"}
 
 --- STDERR ---

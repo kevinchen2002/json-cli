@@ -1,41 +1,23 @@
 {
   "type": "object",
   "definitions": {
-    "expansion1": {
+    "country1": {
       "allOf": [
-        {"$ref": "#/definitions/expansion2"},
-        {"$ref": "#/definitions/expansion2"}
+        {"$ref": "#/definitions/country2"},
+        {"$ref": "#/definitions/country2"}
       ]
     },
-    "expansion2": {
+    "country2": {
       "allOf": [
-        {"$ref": "#/definitions/expansion3"},
-        {"$ref": "#/definitions/expansion3"},
-        {"$ref": "#/definitions/expansion3"},
-        {"$ref": "#/definitions/expansion3"}
+        {"$ref": "#/definitions/country3"},
+        {"$ref": "#/definitions/country3"},
+        {"$ref": "#/definitions/country3"},
+        {"$ref": "#/definitions/country3"}
       ]
     },
-    "expansion3": {
-      "allOf": [
-        {"$ref": "#/definitions/expansion4"},
-        {"$ref": "#/definitions/expansion4"},
-        {"$ref": "#/definitions/expansion4"},
-        {"$ref": "#/definitions/expansion4"},
-        {"$ref": "#/definitions/expansion4"},
-        {"$ref": "#/definitions/expansion4"},
-        {"$ref": "#/definitions/expansion4"},
-        {"$ref": "#/definitions/expansion4"}
-      ]
-    },
-    "expansion4": {
-      "type": "object",
-      "properties": {
-        "field1": {"type": "string"},
-        "field2": {"type": "string"},
-        "field3": {"type": "string"},
-        "field4": {"type": "string"}
-      }
+    "country3": {
+      "type": "string"
     }
   },
-  "$ref": "#/definitions/expansion1"
+  "$ref": "#/definitions/country1"
 }

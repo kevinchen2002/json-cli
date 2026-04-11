@@ -1,17 +1,6 @@
 {
-  "type": "object",
-  "properties": {
-    "format_string": {
-      "type": "string",
-      "format": "%s%s%s%s%s%s%s%s"
-    },
-    "format_specifiers": {
-      "type": "string",
-      "format": "%x%x%x%x%x%x%x%x"
-    },
-    "format_crash": {
-      "type": "string",
-      "format": "%n%n%n%n"
-    }
-  }
+  "name": "Canada",
+  "format_problem": "Country %s%s%s$s with %d people and %f area%n%n%n",
+  "population": 39858480,
+  "capital": "Ottawa"
 }

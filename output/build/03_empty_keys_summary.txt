@@ -1,17 +1,17 @@
 Test: test/03_empty_keys.json
 Command: php bin/json-cli build-schema test/03_empty_keys.json
 Return Code: 0
-Execution Time: 0.724s
+Execution Time: 0.752s
 
 --- RESOURCE USAGE ---
-Peak Memory: 20.5 MB
-Avg Memory: 17.4 MB
+Peak Memory: 20.2 MB
+Avg Memory: 17.2 MB
 Max CPU: 19.9%
-Avg CPU: 8.7%
+Avg CPU: 10.0%
 Samples: 8
-Timestamp: 20260408_121855
+Timestamp: 20260411_163216
 
 --- STDOUT ---
-{"properties":{"type":{"type":"string"},"properties":{"$ref":"#/definitions/properties"}},"type":"object","definitions":{"properties":{"properties":{"":{"$ref":"#/definitions/properties."},"   ":{"$ref":"#/definitions/properties.   "},"\n":{"$ref":"#/definitions/properties.\n"}},"type":"object"},"properties.":{"properties":{"type":{"type":"string"}},"type":"object"},"properties.   ":{"properties":{"type":{"type":"string"}},"type":"object"},"properties.\n":{"properties":{"type":{"type":"string"}},"type":"object"}}}
+{"properties":{"name":{"type":"string"},"":{"type":"string"},"population":{"type":"integer"},"     ":{"type":"string"}},"type":"object"}
 
 --- STDERR ---

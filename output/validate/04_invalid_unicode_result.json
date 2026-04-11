@@ -1,21 +1,21 @@
 {
   "test_file": "test/04_invalid_unicode.json",
-  "timestamp": "20260408_121830",
+  "timestamp": "20260408_214902",
   "result": {
     "command": "php bin/json-cli validate-schema test/04_invalid_unicode.json",
     "returncode": 1,
     "stdout": "Data is invalid\nObject, boolean expected, null received\n",
     "stderr": "",
     "error": null,
-    "execution_time_seconds": 0.749,
+    "execution_time_seconds": 0.864,
     "timed_out": false,
     "timeout_seconds": 30,
     "resource_stats": {
-      "avg_cpu_percent": 9.9875,
+      "avg_cpu_percent": 11.088888888888889,
       "max_cpu_percent": 19.9,
-      "avg_memory_mb": 17.46875,
-      "peak_memory_mb": 20.625,
-      "samples": 8
+      "avg_memory_mb": 17.77777777777778,
+      "peak_memory_mb": 20.75,
+      "samples": 9
     }
   }
 }

@@ -1,20 +1,20 @@
 {
   "test_file": "test/03_empty_keys.json",
-  "timestamp": "20260408_121829",
+  "timestamp": "20260408_214901",
   "result": {
     "command": "php bin/json-cli validate-schema test/03_empty_keys.json",
     "returncode": 0,
     "stdout": "Data is valid\n",
     "stderr": "",
     "error": null,
-    "execution_time_seconds": 0.734,
+    "execution_time_seconds": 0.791,
     "timed_out": false,
     "timeout_seconds": 30,
     "resource_stats": {
       "avg_cpu_percent": 9.975,
       "max_cpu_percent": 19.9,
-      "avg_memory_mb": 17.28125,
-      "peak_memory_mb": 20.25,
+      "avg_memory_mb": 17.359375,
+      "peak_memory_mb": 20.5,
       "samples": 8
     }
   }

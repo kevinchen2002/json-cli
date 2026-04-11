@@ -1,15 +1,15 @@
 Test: test/14_schema_bomb.json
 Command: php bin/json-cli validate-schema test/14_schema_bomb.json
 Return Code: 0
-Execution Time: 0.727s
+Execution Time: 0.791s
 
 --- RESOURCE USAGE ---
-Peak Memory: 20.5 MB
-Avg Memory: 17.4 MB
+Peak Memory: 20.4 MB
+Avg Memory: 17.2 MB
 Max CPU: 19.9%
 Avg CPU: 10.0%
 Samples: 8
-Timestamp: 20260408_121838
+Timestamp: 20260408_214910
 
 --- STDOUT ---
 Data is valid

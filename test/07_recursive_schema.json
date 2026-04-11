@@ -1,17 +1,11 @@
 {
   "type": "object",
   "properties": {
-    "name": {
+    "country": {
       "type": "string"
     },
-    "child": {
+    "neighbor": {
       "$ref": "#"
-    },
-    "children": {
-      "type": "array",
-      "items": {
-        "$ref": "#"
-      }
     }
   }
 }

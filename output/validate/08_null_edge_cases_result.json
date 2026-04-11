@@ -1,21 +1,21 @@
 {
   "test_file": "test/08_null_edge_cases.json",
-  "timestamp": "20260408_121833",
+  "timestamp": "20260408_214905",
   "result": {
     "command": "php bin/json-cli validate-schema test/08_null_edge_cases.json",
-    "returncode": 1,
-    "stdout": "Data is invalid\nNo valid results for anyOf {\n  0: Enum failed, enum: [\"array\",\"boolean\",\"integer\",\"null\",\"number\",\"object\",\"string\"], data: null at #->properties:type->anyOf[0]\n  1: Array expected, null received at #->properties:type->anyOf[1]\n} at #->properties:type\n",
+    "returncode": 0,
+    "stdout": "Data is valid\n",
     "stderr": "",
     "error": null,
-    "execution_time_seconds": 0.775,
+    "execution_time_seconds": 0.922,
     "timed_out": false,
     "timeout_seconds": 30,
     "resource_stats": {
-      "avg_cpu_percent": 9.975,
-      "max_cpu_percent": 19.9,
-      "avg_memory_mb": 17.578125,
-      "peak_memory_mb": 20.625,
-      "samples": 8
+      "avg_cpu_percent": 11.940000000000001,
+      "max_cpu_percent": 29.9,
+      "avg_memory_mb": 17.8625,
+      "peak_memory_mb": 20.5,
+      "samples": 10
     }
   }
 }

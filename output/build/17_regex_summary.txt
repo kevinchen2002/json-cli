@@ -1,17 +1,17 @@
 Test: test/17_regex.json
 Command: php bin/json-cli build-schema test/17_regex.json
 Return Code: 0
-Execution Time: 0.76s
+Execution Time: 0.747s
 
 --- RESOURCE USAGE ---
-Peak Memory: 20.5 MB
-Avg Memory: 17.4 MB
+Peak Memory: 20.2 MB
+Avg Memory: 17.3 MB
 Max CPU: 19.9%
 Avg CPU: 10.0%
 Samples: 8
-Timestamp: 20260408_121905
+Timestamp: 20260411_163227
 
 --- STDOUT ---
-{"properties":{"type":{"type":"string"},"properties":{"$ref":"#/definitions/properties"}},"type":"object","definitions":{"properties":{"properties":{"username":{"$ref":"#/definitions/properties.username"},"email":{"$ref":"#/definitions/properties.email"},"phone":{"$ref":"#/definitions/properties.phone"},"catastrophic":{"$ref":"#/definitions/properties.catastrophic"}},"type":"object"},"properties.username":{"properties":{"type":{"type":"string"},"pattern":{"type":"string"}},"type":"object"},"properties.email":{"properties":{"type":{"type":"string"},"pattern":{"type":"string"}},"type":"object"},"properties.phone":{"properties":{"type":{"type":"string"},"pattern":{"type":"string"}},"type":"object"},"properties.catastrophic":{"properties":{"type":{"type":"string"},"pattern":{"type":"string"}},"type":"object"}}}
+{"properties":{"type":{"type":"string"},"properties":{"$ref":"#/definitions/properties"}},"type":"object","definitions":{"properties":{"properties":{"country_code":{"$ref":"#/definitions/properties.country_code"},"postal_code":{"$ref":"#/definitions/properties.postal_code"},"catastrophic_regex":{"$ref":"#/definitions/properties.catastrophic_regex"}},"type":"object"},"properties.country_code":{"properties":{"type":{"type":"string"},"pattern":{"type":"string"}},"type":"object"},"properties.postal_code":{"properties":{"type":{"type":"string"},"pattern":{"type":"string"}},"type":"object"},"properties.catastrophic_regex":{"properties":{"type":{"type":"string"},"pattern":{"type":"string"}},"type":"object"}}}
 
 --- STDERR ---

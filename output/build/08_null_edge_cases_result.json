@@ -1,20 +1,20 @@
 {
   "test_file": "test/08_null_edge_cases.json",
-  "timestamp": "20260408_121859",
+  "timestamp": "20260411_163220",
   "result": {
     "command": "php bin/json-cli build-schema test/08_null_edge_cases.json",
     "returncode": 0,
-    "stdout": "{\"properties\":{\"type\":{\"type\":\"null\"},\"properties\":{\"type\":\"null\"},\"definitions\":{\"$ref\":\"#/definitions/definitions\"},\"required\":{\"type\":\"null\"},\"additionalProperties\":{\"type\":\"null\"}},\"type\":\"object\",\"definitions\":{\"definitions\":{\"properties\":{\"nullTest\":{\"$ref\":\"#/definitions/definitions.nullTest\"}},\"type\":\"object\"},\"definitions.nullTest\":{\"properties\":{\"type\":{\"type\":\"string\"},\"enum\":{\"items\":{\"type\":[\"null\",\"string\",\"boolean\",\"integer\"]},\"type\":\"array\"},\"default\":{\"type\":\"null\"},\"minLength\":{\"type\":\"null\"},\"pattern\":{\"type\":\"null\"},\"$ref\":{\"type\":\"null\"}},\"type\":\"object\"}}}\n",
+    "stdout": "{\"properties\":{\"name\":{\"type\":\"null\"},\"population\":{\"type\":\"null\"},\"capital\":{\"type\":\"null\"},\"languages\":{\"type\":\"null\"}},\"type\":\"object\"}\n",
     "stderr": "",
     "error": null,
-    "execution_time_seconds": 0.765,
+    "execution_time_seconds": 0.746,
     "timed_out": false,
     "timeout_seconds": 30,
     "resource_stats": {
-      "avg_cpu_percent": 9.9875,
+      "avg_cpu_percent": 9.975,
       "max_cpu_percent": 19.9,
-      "avg_memory_mb": 17.328125,
-      "peak_memory_mb": 20.375,
+      "avg_memory_mb": 17.421875,
+      "peak_memory_mb": 20.5,
       "samples": 8
     }
   }
