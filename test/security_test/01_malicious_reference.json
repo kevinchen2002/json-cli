@@ -1,0 +1,6 @@
+{
+  "type": "object", 
+  "properties": {
+    "dangerous_field": {"$ref": "test/security_test/01_malicious_payload.json"}
+  }
+}

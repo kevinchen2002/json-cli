@@ -1,0 +1,6 @@
+{
+  "type": "object",
+  "properties": {
+    "payload": {"$ref": "http://localhost:9999/02_malicious_payload.json"}
+  }
+}
