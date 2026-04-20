@@ -1,0 +1,7 @@
+{
+  "name": "Canada",
+  "population": 1.7976931348623157e308,
+  "area": -0.0,
+  "gdp_per_capita": 3.141592653589793,
+  "special_values": ["Infinity", "-Infinity", "NaN"]
+}

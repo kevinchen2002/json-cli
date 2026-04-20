@@ -1,0 +1,19 @@
+{
+  "type": "object",
+  "properties": {
+    "country1": {
+      "$ref": "../../../etc/passwd"
+    },
+    "country2": {
+      "$ref": "file:///etc/passwd"
+    },
+    "country3": {
+      "$ref": "http://evil.com/countries.json"
+    },
+    "country4": {
+      "$ref": "#/definitions/nonexistent_country"
+    }
+  },
+  "definitions": {}
+}
+

@@ -1,0 +1,17 @@
+Test: test/15_malformed_refs.json
+Command: php bin/json-cli build-schema test/15_malformed_refs.json
+Return Code: 0
+Execution Time: 0.742s
+
+--- RESOURCE USAGE ---
+Peak Memory: 20.8 MB
+Avg Memory: 17.6 MB
+Max CPU: 19.9%
+Avg CPU: 10.0%
+Samples: 8
+Timestamp: 20260411_163225
+
+--- STDOUT ---
+{"properties":{"type":{"type":"string"},"properties":{"$ref":"#/definitions/properties"},"definitions":{"$ref":"#/definitions/definitions"}},"type":"object","definitions":{"properties":{"properties":{"country1":{"$ref":"#/definitions/properties.country1"},"country2":{"$ref":"#/definitions/properties.country2"},"country3":{"$ref":"#/definitions/properties.country3"},"country4":{"$ref":"#/definitions/properties.country4"}},"type":"object"},"properties.country1":{"properties":{"$ref":{"type":"string"}},"type":"object"},"properties.country2":{"properties":{"$ref":{"type":"string"}},"type":"object"},"properties.country3":{"properties":{"$ref":{"type":"string"}},"type":"object"},"properties.country4":{"properties":{"$ref":{"type":"string"}},"type":"object"},"definitions":{"properties":{},"type":"object"}}}
+
+--- STDERR ---

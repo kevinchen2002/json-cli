@@ -1,0 +1,16 @@
+Test: test/15_malformed_refs.json
+Command: php bin/json-cli validate-schema test/15_malformed_refs.json
+Return Code: 255
+Execution Time: 0.77s
+
+--- RESOURCE USAGE ---
+Peak Memory: 20.4 MB
+Avg Memory: 17.3 MB
+Max CPU: 19.9%
+Avg CPU: 10.0%
+Samples: 8
+Timestamp: 20260408_214911
+
+--- STDOUT ---
+
+--- STDERR ---

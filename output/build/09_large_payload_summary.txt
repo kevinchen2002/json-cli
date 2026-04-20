@@ -1,0 +1,17 @@
+Test: test/09_large_payload.json
+Command: php bin/json-cli build-schema test/09_large_payload.json
+Return Code: 0
+Execution Time: 0.739s
+
+--- RESOURCE USAGE ---
+Peak Memory: 20.2 MB
+Avg Memory: 17.2 MB
+Max CPU: 19.9%
+Avg CPU: 8.7%
+Samples: 8
+Timestamp: 20260411_163221
+
+--- STDOUT ---
+{"properties":{"name":{"type":"string"},"population":{"type":"integer"},"very_long_description":{"type":"string"},"capital":{"type":"string"}},"type":"object"}
+
+--- STDERR ---

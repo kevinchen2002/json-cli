@@ -1,0 +1,17 @@
+Test: test/03_empty_keys.json
+Command: php bin/json-cli build-schema test/03_empty_keys.json
+Return Code: 0
+Execution Time: 0.752s
+
+--- RESOURCE USAGE ---
+Peak Memory: 20.2 MB
+Avg Memory: 17.2 MB
+Max CPU: 19.9%
+Avg CPU: 10.0%
+Samples: 8
+Timestamp: 20260411_163216
+
+--- STDOUT ---
+{"properties":{"name":{"type":"string"},"":{"type":"string"},"population":{"type":"integer"},"     ":{"type":"string"}},"type":"object"}
+
+--- STDERR ---

@@ -1,0 +1,103 @@
+Running build-schema security tests...
+============================================================
+Testing: 00_valid.json -> PASS (2.964s)
+    Return code: 0
+    Resources: CPU 29.9% peak, Memory 20.4MB peak
+    STDOUT: {"properties":{"type":{"type":"string"},"properties":{"$ref":"#/definitions/properties"},"required":...
+Testing: 01_syntax_error.json -> FAIL (0.794s) (Expected: REJECT, Got: ACCEPT)
+    Return code: 0
+    Resources: CPU 19.9% peak, Memory 20.4MB peak
+    STDOUT: {"type":"null"}
+...
+Testing: 02_duplicate_keys.json -> FAIL (0.737s) (Expected: REJECT, Got: ACCEPT)
+    Return code: 0
+    Resources: CPU 19.9% peak, Memory 20.5MB peak
+    STDOUT: {"properties":{"name":{"type":"string"},"population":{"type":"integer"},"capital":{"type":"string"}}...
+Testing: 03_empty_keys.json -> FAIL (0.752s) (Expected: REJECT, Got: ACCEPT)
+    Return code: 0
+    Resources: CPU 19.9% peak, Memory 20.2MB peak
+    STDOUT: {"properties":{"name":{"type":"string"},"":{"type":"string"},"population":{"type":"integer"},"     "...
+Testing: 04_invalid_unicode.json -> FAIL (0.732s) (Expected: REJECT, Got: ACCEPT)
+    Return code: 0
+    Resources: CPU 19.9% peak, Memory 20.4MB peak
+    STDOUT: {"type":"null"}
+...
+Testing: 05_escape_injection.json -> FAIL (0.730s) (Expected: REJECT, Got: ACCEPT)
+    Return code: 0
+    Resources: CPU 19.9% peak, Memory 20.2MB peak
+    STDOUT: {"properties":{"name":{"type":"string"},"dangerous_field":{"type":"string"},"population":{"type":"in...
+Testing: 06_cyclical_reference.json -> FAIL (0.736s) (Expected: REJECT, Got: ACCEPT)
+    Return code: 0
+    Resources: CPU 19.9% peak, Memory 20.5MB peak
+    STDOUT: {"properties":{"type":{"type":"string"},"definitions":{"$ref":"#/definitions/definitions"},"$ref":{"...
+Testing: 07_recursive_schema.json -> FAIL (0.735s) (Expected: REJECT, Got: ACCEPT)
+    Return code: 0
+    Resources: CPU 19.9% peak, Memory 20.5MB peak
+    STDOUT: {"properties":{"type":{"type":"string"},"properties":{"$ref":"#/definitions/properties"}},"type":"ob...
+Testing: 08_null_edge_cases.json -> FAIL (0.746s) (Expected: REJECT, Got: ACCEPT)
+    Return code: 0
+    Resources: CPU 19.9% peak, Memory 20.5MB peak
+    STDOUT: {"properties":{"name":{"type":"null"},"population":{"type":"null"},"capital":{"type":"null"},"langua...
+Testing: 09_large_payload.json -> FAIL (0.739s) (Expected: REJECT, Got: ACCEPT)
+    Return code: 0
+    Resources: CPU 19.9% peak, Memory 20.2MB peak
+    STDOUT: {"properties":{"name":{"type":"string"},"population":{"type":"integer"},"very_long_description":{"ty...
+Testing: 10_deep_nesting.json -> FAIL (0.787s) (Expected: REJECT, Got: ACCEPT)
+    Return code: 0
+    Resources: CPU 19.9% peak, Memory 20.4MB peak
+    STDOUT: {"properties":{"type":{"type":"string"},"properties":{"$ref":"#/definitions/properties"}},"type":"ob...
+Testing: 11_value_edge_cases.json -> FAIL (0.736s) (Expected: REJECT, Got: ACCEPT)
+    Return code: 0
+    Resources: CPU 19.9% peak, Memory 20.4MB peak
+    STDOUT: {"properties":{"name":{"type":"string"},"population":{"type":"number"},"area":{"type":"number"},"gdp...
+Testing: 12_exponential_expansion.json -> FAIL (0.742s) (Expected: REJECT, Got: ACCEPT)
+    Return code: 0
+    Resources: CPU 19.9% peak, Memory 20.4MB peak
+    STDOUT: {"properties":{"type":{"type":"string"},"definitions":{"$ref":"#/definitions/definitions"},"$ref":{"...
+Testing: 13_injection_attack.json -> FAIL (0.739s) (Expected: REJECT, Got: ACCEPT)
+    Return code: 0
+    Resources: CPU 19.9% peak, Memory 20.2MB peak
+    STDOUT: {"properties":{"type":{"type":"string"},"properties":{"$ref":"#/definitions/properties"},"patternPro...
+Testing: 14_schema_bomb.json -> FAIL (0.741s) (Expected: REJECT, Got: ACCEPT)
+    Return code: 0
+    Resources: CPU 19.9% peak, Memory 20.2MB peak
+    STDOUT: {"properties":{"$schema":{"type":"string"},"type":{"type":"string"},"items":{"$ref":"#/definitions/i...
+Testing: 15_malformed_refs.json -> FAIL (0.742s) (Expected: REJECT, Got: ACCEPT)
+    Return code: 0
+    Resources: CPU 19.9% peak, Memory 20.8MB peak
+    STDOUT: {"properties":{"type":{"type":"string"},"properties":{"$ref":"#/definitions/properties"},"definition...
+Testing: 16_mixed_attacks.json -> FAIL (0.739s) (Expected: REJECT, Got: ACCEPT)
+    Return code: 0
+    Resources: CPU 19.9% peak, Memory 20.4MB peak
+    STDOUT: {"properties":{"__proto__":{"$ref":"#/definitions/__proto__"},"type":{"type":"null"},"":{"type":"str...
+Testing: 17_regex.json -> FAIL (0.747s) (Expected: REJECT, Got: ACCEPT)
+    Return code: 0
+    Resources: CPU 19.9% peak, Memory 20.2MB peak
+    STDOUT: {"properties":{"type":{"type":"string"},"properties":{"$ref":"#/definitions/properties"}},"type":"ob...
+Testing: 18_integer_overflow.json -> FAIL (0.742s) (Expected: REJECT, Got: ACCEPT)
+    Return code: 0
+    Resources: CPU 19.9% peak, Memory 20.2MB peak
+    STDOUT: {"properties":{"name":{"type":"string"},"population":{"type":"number"},"area_overflow":{"type":"numb...
+Testing: 19_conditional_bombs.json -> FAIL (0.783s) (Expected: REJECT, Got: ACCEPT)
+    Return code: 0
+    Resources: CPU 19.9% peak, Memory 20.1MB peak
+    STDOUT: {"properties":{"if":{"$ref":"#/definitions/if"},"then":{"$ref":"#/definitions/then"},"else":{"$ref":...
+Testing: 20_format_injection.json -> FAIL (0.765s) (Expected: REJECT, Got: ACCEPT)
+    Return code: 0
+    Resources: CPU 19.9% peak, Memory 20.4MB peak
+    STDOUT: {"properties":{"name":{"type":"string"},"format_problem":{"type":"string"},"population":{"type":"int...
+
+============================================================
+SUMMARY
+============================================================
+Total tests: 21
+Expected behavior: 1
+Security failures: 20
+Errors: 0
+Timeouts: 0
+Total execution time: 17.9s
+
+Detailed results saved to: output
+Summary report: output/build_summary.txt
+
+!!!  SECURITY ISSUES DETECTED: 20 test(s) failed

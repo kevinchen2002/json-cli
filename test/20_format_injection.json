@@ -1,0 +1,6 @@
+{
+  "name": "Canada",
+  "format_problem": "Country %s%s%s$s with %d people and %f area%n%n%n",
+  "population": 39858480,
+  "capital": "Ottawa"
+}

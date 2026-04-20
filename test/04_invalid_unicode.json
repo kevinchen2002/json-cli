@@ -1,0 +1,6 @@
+{
+  "name": "Cañada\uD800 with an unclosed surrogate pair",
+  "population": 39858480,
+  "capital": "Ottawa\u0000 with a null character",
+  "description": "This is invalid unicode\uFFFE"
+}

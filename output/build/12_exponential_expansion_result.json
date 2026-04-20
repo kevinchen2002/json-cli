@@ -1,0 +1,21 @@
+{
+  "test_file": "test/12_exponential_expansion.json",
+  "timestamp": "20260411_163223",
+  "result": {
+    "command": "php bin/json-cli build-schema test/12_exponential_expansion.json",
+    "returncode": 0,
+    "stdout": "{\"properties\":{\"type\":{\"type\":\"string\"},\"definitions\":{\"$ref\":\"#/definitions/definitions\"},\"$ref\":{\"type\":\"string\"}},\"type\":\"object\",\"definitions\":{\"definitions\":{\"properties\":{\"country1\":{\"$ref\":\"#/definitions/definitions.country1\"},\"country2\":{\"$ref\":\"#/definitions/definitions.country2\"},\"country3\":{\"$ref\":\"#/definitions/definitions.country3\"}},\"type\":\"object\"},\"definitions.country1\":{\"properties\":{\"allOf\":{\"items\":{\"$ref\":\"#/definitions/definitions.country1.allOf.element\"},\"type\":\"array\"}},\"type\":\"object\"},\"definitions.country1.allOf.element\":{\"properties\":{\"$ref\":{\"type\":\"string\"}},\"type\":\"object\"},\"definitions.country2\":{\"properties\":{\"allOf\":{\"items\":{\"$ref\":\"#/definitions/definitions.country2.allOf.element\"},\"type\":\"array\"}},\"type\":\"object\"},\"definitions.country2.allOf.element\":{\"properties\":{\"$ref\":{\"type\":\"string\"}},\"type\":\"object\"},\"definitions.country3\":{\"properties\":{\"type\":{\"type\":\"string\"}},\"type\":\"object\"}}}\n",
+    "stderr": "",
+    "error": null,
+    "execution_time_seconds": 0.742,
+    "timed_out": false,
+    "timeout_seconds": 30,
+    "resource_stats": {
+      "avg_cpu_percent": 9.975,
+      "max_cpu_percent": 19.9,
+      "avg_memory_mb": 17.28125,
+      "peak_memory_mb": 20.375,
+      "samples": 8
+    }
+  }
+}

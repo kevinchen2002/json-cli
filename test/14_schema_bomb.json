@@ -1,0 +1,33 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "array",
+  "items": {
+    "type": "array",
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "array",
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1000
+              },
+              "minItems": 100
+            },
+            "minItems": 100
+          },
+          "minItems": 100
+        },
+        "minItems": 100
+      },
+      "minItems": 100
+    },
+    "minItems": 100
+  },
+  "minItems": 100
+}

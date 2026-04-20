@@ -1,0 +1,21 @@
+{
+  "test_file": "test/18_integer_overflow.json",
+  "timestamp": "20260411_163227",
+  "result": {
+    "command": "php bin/json-cli build-schema test/18_integer_overflow.json",
+    "returncode": 0,
+    "stdout": "{\"properties\":{\"name\":{\"type\":\"string\"},\"population\":{\"type\":\"number\"},\"area_overflow\":{\"type\":\"number\"},\"gdp\":{\"type\":\"number\"},\"temperature\":{\"type\":\"number\"}},\"type\":\"object\"}\n",
+    "stderr": "",
+    "error": null,
+    "execution_time_seconds": 0.742,
+    "timed_out": false,
+    "timeout_seconds": 30,
+    "resource_stats": {
+      "avg_cpu_percent": 9.9875,
+      "max_cpu_percent": 19.9,
+      "avg_memory_mb": 17.234375,
+      "peak_memory_mb": 20.25,
+      "samples": 8
+    }
+  }
+}

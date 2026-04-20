@@ -1,0 +1,18 @@
+Test: test/04_invalid_unicode.json
+Command: php bin/json-cli validate-schema test/04_invalid_unicode.json
+Return Code: 1
+Execution Time: 0.864s
+
+--- RESOURCE USAGE ---
+Peak Memory: 20.8 MB
+Avg Memory: 17.8 MB
+Max CPU: 19.9%
+Avg CPU: 11.1%
+Samples: 9
+Timestamp: 20260408_214902
+
+--- STDOUT ---
+Data is invalid
+Object, boolean expected, null received
+
+--- STDERR ---

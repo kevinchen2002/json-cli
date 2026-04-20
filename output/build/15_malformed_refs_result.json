@@ -1,0 +1,21 @@
+{
+  "test_file": "test/15_malformed_refs.json",
+  "timestamp": "20260411_163225",
+  "result": {
+    "command": "php bin/json-cli build-schema test/15_malformed_refs.json",
+    "returncode": 0,
+    "stdout": "{\"properties\":{\"type\":{\"type\":\"string\"},\"properties\":{\"$ref\":\"#/definitions/properties\"},\"definitions\":{\"$ref\":\"#/definitions/definitions\"}},\"type\":\"object\",\"definitions\":{\"properties\":{\"properties\":{\"country1\":{\"$ref\":\"#/definitions/properties.country1\"},\"country2\":{\"$ref\":\"#/definitions/properties.country2\"},\"country3\":{\"$ref\":\"#/definitions/properties.country3\"},\"country4\":{\"$ref\":\"#/definitions/properties.country4\"}},\"type\":\"object\"},\"properties.country1\":{\"properties\":{\"$ref\":{\"type\":\"string\"}},\"type\":\"object\"},\"properties.country2\":{\"properties\":{\"$ref\":{\"type\":\"string\"}},\"type\":\"object\"},\"properties.country3\":{\"properties\":{\"$ref\":{\"type\":\"string\"}},\"type\":\"object\"},\"properties.country4\":{\"properties\":{\"$ref\":{\"type\":\"string\"}},\"type\":\"object\"},\"definitions\":{\"properties\":{},\"type\":\"object\"}}}\n",
+    "stderr": "",
+    "error": null,
+    "execution_time_seconds": 0.742,
+    "timed_out": false,
+    "timeout_seconds": 30,
+    "resource_stats": {
+      "avg_cpu_percent": 9.9875,
+      "max_cpu_percent": 19.9,
+      "avg_memory_mb": 17.625,
+      "peak_memory_mb": 20.75,
+      "samples": 8
+    }
+  }
+}

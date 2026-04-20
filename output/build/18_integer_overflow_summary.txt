@@ -1,0 +1,17 @@
+Test: test/18_integer_overflow.json
+Command: php bin/json-cli build-schema test/18_integer_overflow.json
+Return Code: 0
+Execution Time: 0.742s
+
+--- RESOURCE USAGE ---
+Peak Memory: 20.2 MB
+Avg Memory: 17.2 MB
+Max CPU: 19.9%
+Avg CPU: 10.0%
+Samples: 8
+Timestamp: 20260411_163227
+
+--- STDOUT ---
+{"properties":{"name":{"type":"string"},"population":{"type":"number"},"area_overflow":{"type":"number"},"gdp":{"type":"number"},"temperature":{"type":"number"}},"type":"object"}
+
+--- STDERR ---

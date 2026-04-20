@@ -1,0 +1,18 @@
+Test: test/01_syntax_error.json
+Command: php bin/json-cli validate-schema test/01_syntax_error.json
+Return Code: 1
+Execution Time: 0.955s
+
+--- RESOURCE USAGE ---
+Peak Memory: 20.6 MB
+Avg Memory: 17.8 MB
+Max CPU: 19.9%
+Avg CPU: 9.0%
+Samples: 10
+Timestamp: 20260408_214859
+
+--- STDOUT ---
+Data is invalid
+Object, boolean expected, null received
+
+--- STDERR ---

@@ -1,0 +1,6 @@
+{
+  "name": "Canada",
+  "dangerous_field": "Country data with\"escaped\"quotes\nand\nline\nbreaks",
+  "population": 39858480,
+  "capital": "Ottawa"
+}

@@ -1,0 +1,21 @@
+{
+  "test_file": "test/03_empty_keys.json",
+  "timestamp": "20260411_163216",
+  "result": {
+    "command": "php bin/json-cli build-schema test/03_empty_keys.json",
+    "returncode": 0,
+    "stdout": "{\"properties\":{\"name\":{\"type\":\"string\"},\"\":{\"type\":\"string\"},\"population\":{\"type\":\"integer\"},\"     \":{\"type\":\"string\"}},\"type\":\"object\"}\n",
+    "stderr": "",
+    "error": null,
+    "execution_time_seconds": 0.752,
+    "timed_out": false,
+    "timeout_seconds": 30,
+    "resource_stats": {
+      "avg_cpu_percent": 9.975,
+      "max_cpu_percent": 19.9,
+      "avg_memory_mb": 17.15625,
+      "peak_memory_mb": 20.25,
+      "samples": 8
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "if": {
+    "properties": {
+      "type": {
+        "const": "bomb"
+      }
+    }
+  },
+  "then": {
+    "properties": {
+      "data": {
+        "allOf": [
+          {"$ref": "#/definitions/bomb1"},
+          {"$ref": "#/definitions/bomb2"}
+        ]
+      }
+    }
+  },
+  "else": {
+    "anyOf": [
+      {"$ref": "#/definitions/bomb1"},
+      {"$ref": "#/definitions/bomb2"}
+    ]
+  },
+  "definitions": {
+    "bomb1": {
+      "allOf": [
+        {"$ref": "#/definitions/bomb2"},
+        {"$ref": "#/definitions/bomb3"}
+      ]
+    },
+    "bomb2": {
+      "allOf": [
+        {"$ref": "#/definitions/bomb1"},
+        {"$ref": "#/definitions/bomb3"}
+      ]
+    },
+    "bomb3": {
+      "anyOf": [
+        {"$ref": "#/definitions/bomb1"},
+        {"$ref": "#/definitions/bomb2"}
+      ]
+    }
+  }
+}

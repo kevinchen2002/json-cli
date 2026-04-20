@@ -1,0 +1,21 @@
+{
+  "test_file": "test/09_large_payload.json",
+  "timestamp": "20260411_163221",
+  "result": {
+    "command": "php bin/json-cli build-schema test/09_large_payload.json",
+    "returncode": 0,
+    "stdout": "{\"properties\":{\"name\":{\"type\":\"string\"},\"population\":{\"type\":\"integer\"},\"very_long_description\":{\"type\":\"string\"},\"capital\":{\"type\":\"string\"}},\"type\":\"object\"}\n",
+    "stderr": "",
+    "error": null,
+    "execution_time_seconds": 0.739,
+    "timed_out": false,
+    "timeout_seconds": 30,
+    "resource_stats": {
+      "avg_cpu_percent": 8.7375,
+      "max_cpu_percent": 19.9,
+      "avg_memory_mb": 17.234375,
+      "peak_memory_mb": 20.25,
+      "samples": 8
+    }
+  }
+}

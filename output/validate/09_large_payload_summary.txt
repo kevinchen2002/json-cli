@@ -1,0 +1,17 @@
+Test: test/09_large_payload.json
+Command: php bin/json-cli validate-schema test/09_large_payload.json
+Return Code: 0
+Execution Time: 0.757s
+
+--- RESOURCE USAGE ---
+Peak Memory: 20.2 MB
+Avg Memory: 17.1 MB
+Max CPU: 19.9%
+Avg CPU: 11.2%
+Samples: 8
+Timestamp: 20260408_214906
+
+--- STDOUT ---
+Data is valid
+
+--- STDERR ---

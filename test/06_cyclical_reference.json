@@ -1,0 +1,13 @@
+{
+  "type": "object",
+  "definitions": {
+    "Country": {
+      "$ref": "#/definitions/Neighbor"
+    },
+    "Neighbor": {
+      "$ref": "#/definitions/Country"
+    }
+  },
+  "$ref": "#/definitions/Country"
+}
+

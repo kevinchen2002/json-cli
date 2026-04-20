@@ -1,0 +1,21 @@
+Test: test/16_mixed_attacks.json
+Command: php bin/json-cli validate-schema test/16_mixed_attacks.json
+Return Code: 1
+Execution Time: 0.776s
+
+--- RESOURCE USAGE ---
+Peak Memory: 20.5 MB
+Avg Memory: 17.4 MB
+Max CPU: 19.9%
+Avg CPU: 10.0%
+Samples: 8
+Timestamp: 20260408_214911
+
+--- STDOUT ---
+Data is invalid
+No valid results for anyOf {
+  0: Enum failed, enum: ["array","boolean","integer","null","number","object","string"], data: null at #->properties:type->anyOf[0]
+  1: Array expected, null received at #->properties:type->anyOf[1]
+} at #->properties:type
+
+--- STDERR ---

@@ -1,0 +1,21 @@
+{
+  "test_file": "test/06_cyclical_reference.json",
+  "timestamp": "20260408_214904",
+  "result": {
+    "command": "php bin/json-cli validate-schema test/06_cyclical_reference.json",
+    "returncode": 0,
+    "stdout": "Data is valid\n",
+    "stderr": "",
+    "error": null,
+    "execution_time_seconds": 0.819,
+    "timed_out": false,
+    "timeout_seconds": 30,
+    "resource_stats": {
+      "avg_cpu_percent": 9.977777777777778,
+      "max_cpu_percent": 19.9,
+      "avg_memory_mb": 17.90277777777778,
+      "peak_memory_mb": 20.75,
+      "samples": 9
+    }
+  }
+}

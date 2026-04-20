@@ -1,0 +1,21 @@
+{
+  "test_file": "test/12_exponential_expansion.json",
+  "timestamp": "20260408_214908",
+  "result": {
+    "command": "php bin/json-cli validate-schema test/12_exponential_expansion.json",
+    "returncode": 0,
+    "stdout": "Data is valid\n",
+    "stderr": "",
+    "error": null,
+    "execution_time_seconds": 0.776,
+    "timed_out": false,
+    "timeout_seconds": 30,
+    "resource_stats": {
+      "avg_cpu_percent": 9.9875,
+      "max_cpu_percent": 19.9,
+      "avg_memory_mb": 17.40625,
+      "peak_memory_mb": 20.5,
+      "samples": 8
+    }
+  }
+}

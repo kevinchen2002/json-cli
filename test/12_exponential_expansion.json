@@ -1,0 +1,23 @@
+{
+  "type": "object",
+  "definitions": {
+    "country1": {
+      "allOf": [
+        {"$ref": "#/definitions/country2"},
+        {"$ref": "#/definitions/country2"}
+      ]
+    },
+    "country2": {
+      "allOf": [
+        {"$ref": "#/definitions/country3"},
+        {"$ref": "#/definitions/country3"},
+        {"$ref": "#/definitions/country3"},
+        {"$ref": "#/definitions/country3"}
+      ]
+    },
+    "country3": {
+      "type": "string"
+    }
+  },
+  "$ref": "#/definitions/country1"
+}

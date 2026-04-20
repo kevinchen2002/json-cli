@@ -1,0 +1,17 @@
+{
+  "type": "object",
+  "properties": {
+    "country_code": {
+      "type": "string",
+      "pattern": "^(C+)+A$"
+    },
+    "postal_code": {
+      "type": "string", 
+      "pattern": "^([A-Z0-9]{3}\\s[A-Z0-9]{3})$"
+    },
+    "catastrophic_regex": {
+      "type": "string",
+      "pattern": "^(a*)*$"
+    }
+  }
+}

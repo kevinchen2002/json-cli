@@ -1,0 +1,17 @@
+Test: test/01_syntax_error.json
+Command: php bin/json-cli build-schema test/01_syntax_error.json
+Return Code: 0
+Execution Time: 0.794s
+
+--- RESOURCE USAGE ---
+Peak Memory: 20.4 MB
+Avg Memory: 17.3 MB
+Max CPU: 19.9%
+Avg CPU: 10.0%
+Samples: 8
+Timestamp: 20260411_163215
+
+--- STDOUT ---
+{"type":"null"}
+
+--- STDERR ---

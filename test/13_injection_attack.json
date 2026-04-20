@@ -1,0 +1,26 @@
+{
+  "type": "object",
+  "properties": {
+    "__proto__": {
+      "type": "object",
+      "properties": {
+        "constructor": {
+          "type": "function"
+        }
+      }
+    },
+    "constructor": {
+      "type": "string",
+      "pattern": ".*eval.*"
+    },
+    "toString": {
+      "type": "string",
+      "format": "javascript-function"
+    }
+  },
+  "patternProperties": {
+    ".*eval.*": {"type": "string"},
+    ".*script.*": {"type": "string"},
+    ".*alert.*": {"type": "string"}
+  }
+}

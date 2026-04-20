@@ -1,0 +1,17 @@
+Test: test/11_value_edge_cases.json
+Command: php bin/json-cli build-schema test/11_value_edge_cases.json
+Return Code: 0
+Execution Time: 0.736s
+
+--- RESOURCE USAGE ---
+Peak Memory: 20.4 MB
+Avg Memory: 17.4 MB
+Max CPU: 19.9%
+Avg CPU: 10.0%
+Samples: 8
+Timestamp: 20260411_163222
+
+--- STDOUT ---
+{"properties":{"name":{"type":"string"},"population":{"type":"number"},"area":{"type":"number"},"gdp_per_capita":{"type":"number"},"special_values":{"items":{"type":"string"},"type":"array"}},"type":"object"}
+
+--- STDERR ---

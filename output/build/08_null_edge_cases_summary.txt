@@ -1,0 +1,17 @@
+Test: test/08_null_edge_cases.json
+Command: php bin/json-cli build-schema test/08_null_edge_cases.json
+Return Code: 0
+Execution Time: 0.746s
+
+--- RESOURCE USAGE ---
+Peak Memory: 20.5 MB
+Avg Memory: 17.4 MB
+Max CPU: 19.9%
+Avg CPU: 10.0%
+Samples: 8
+Timestamp: 20260411_163220
+
+--- STDOUT ---
+{"properties":{"name":{"type":"null"},"population":{"type":"null"},"capital":{"type":"null"},"languages":{"type":"null"}},"type":"object"}
+
+--- STDERR ---

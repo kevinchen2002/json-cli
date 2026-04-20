@@ -1,0 +1,17 @@
+Test: test/08_null_edge_cases.json
+Command: php bin/json-cli validate-schema test/08_null_edge_cases.json
+Return Code: 0
+Execution Time: 0.922s
+
+--- RESOURCE USAGE ---
+Peak Memory: 20.5 MB
+Avg Memory: 17.9 MB
+Max CPU: 29.9%
+Avg CPU: 11.9%
+Samples: 10
+Timestamp: 20260408_214905
+
+--- STDOUT ---
+Data is valid
+
+--- STDERR ---

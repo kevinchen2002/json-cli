@@ -1,0 +1,17 @@
+Test: test/17_regex.json
+Command: php bin/json-cli validate-schema test/17_regex.json
+Return Code: 0
+Execution Time: 0.721s
+
+--- RESOURCE USAGE ---
+Peak Memory: 20.2 MB
+Avg Memory: 17.2 MB
+Max CPU: 19.9%
+Avg CPU: 10.0%
+Samples: 8
+Timestamp: 20260408_214912
+
+--- STDOUT ---
+Data is valid
+
+--- STDERR ---

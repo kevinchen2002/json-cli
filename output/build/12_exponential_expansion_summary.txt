@@ -1,0 +1,17 @@
+Test: test/12_exponential_expansion.json
+Command: php bin/json-cli build-schema test/12_exponential_expansion.json
+Return Code: 0
+Execution Time: 0.742s
+
+--- RESOURCE USAGE ---
+Peak Memory: 20.4 MB
+Avg Memory: 17.3 MB
+Max CPU: 19.9%
+Avg CPU: 10.0%
+Samples: 8
+Timestamp: 20260411_163223
+
+--- STDOUT ---
+{"properties":{"type":{"type":"string"},"definitions":{"$ref":"#/definitions/definitions"},"$ref":{"type":"string"}},"type":"object","definitions":{"definitions":{"properties":{"country1":{"$ref":"#/definitions/definitions.country1"},"country2":{"$ref":"#/definitions/definitions.country2"},"country3":{"$ref":"#/definitions/definitions.country3"}},"type":"object"},"definitions.country1":{"properties":{"allOf":{"items":{"$ref":"#/definitions/definitions.country1.allOf.element"},"type":"array"}},"type":"object"},"definitions.country1.allOf.element":{"properties":{"$ref":{"type":"string"}},"type":"object"},"definitions.country2":{"properties":{"allOf":{"items":{"$ref":"#/definitions/definitions.country2.allOf.element"},"type":"array"}},"type":"object"},"definitions.country2.allOf.element":{"properties":{"$ref":{"type":"string"}},"type":"object"},"definitions.country3":{"properties":{"type":{"type":"string"}},"type":"object"}}}
+
+--- STDERR ---

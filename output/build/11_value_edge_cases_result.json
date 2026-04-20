@@ -1,0 +1,21 @@
+{
+  "test_file": "test/11_value_edge_cases.json",
+  "timestamp": "20260411_163222",
+  "result": {
+    "command": "php bin/json-cli build-schema test/11_value_edge_cases.json",
+    "returncode": 0,
+    "stdout": "{\"properties\":{\"name\":{\"type\":\"string\"},\"population\":{\"type\":\"number\"},\"area\":{\"type\":\"number\"},\"gdp_per_capita\":{\"type\":\"number\"},\"special_values\":{\"items\":{\"type\":\"string\"},\"type\":\"array\"}},\"type\":\"object\"}\n",
+    "stderr": "",
+    "error": null,
+    "execution_time_seconds": 0.736,
+    "timed_out": false,
+    "timeout_seconds": 30,
+    "resource_stats": {
+      "avg_cpu_percent": 9.975,
+      "max_cpu_percent": 19.9,
+      "avg_memory_mb": 17.421875,
+      "peak_memory_mb": 20.375,
+      "samples": 8
+    }
+  }
+}

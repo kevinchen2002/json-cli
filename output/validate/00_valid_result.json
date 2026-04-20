@@ -1,0 +1,21 @@
+{
+  "test_file": "test/00_valid.json",
+  "timestamp": "20260408_214858",
+  "result": {
+    "command": "php bin/json-cli validate-schema test/00_valid.json",
+    "returncode": 0,
+    "stdout": "Data is valid\n",
+    "stderr": "",
+    "error": null,
+    "execution_time_seconds": 2.381,
+    "timed_out": false,
+    "timeout_seconds": 30,
+    "resource_stats": {
+      "avg_cpu_percent": 4.1625000000000005,
+      "max_cpu_percent": 19.9,
+      "avg_memory_mb": 19.078125,
+      "peak_memory_mb": 20.75,
+      "samples": 24
+    }
+  }
+}
